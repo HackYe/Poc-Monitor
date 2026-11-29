@@ -61,6 +61,7 @@
 - [JRrooot/CVE-2012-2982-Webmin-RCE](https://github.com/JRrooot/CVE-2012-2982-Webmin-RCE)	<img alt="forks" src="https://img.shields.io/github/forks/JRrooot/CVE-2012-2982-Webmin-RCE">	<img alt="stars" src="https://img.shields.io/github/stars/JRrooot/CVE-2012-2982-Webmin-RCE">
 - [danielvilaca/PoC_Webmin](https://github.com/danielvilaca/PoC_Webmin)	<img alt="forks" src="https://img.shields.io/github/forks/danielvilaca/PoC_Webmin">	<img alt="stars" src="https://img.shields.io/github/stars/danielvilaca/PoC_Webmin">
 - [YunesMa/CVE-2012-2982-PoC](https://github.com/YunesMa/CVE-2012-2982-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/YunesMa/CVE-2012-2982-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/YunesMa/CVE-2012-2982-PoC">
+- [marinovharisan/Webmin-1.580---file-show.cgi-Manual-Remote-Command-Execution-Non-Metasploit-](https://github.com/marinovharisan/Webmin-1.580---file-show.cgi-Manual-Remote-Command-Execution-Non-Metasploit-)	<img alt="forks" src="https://img.shields.io/github/forks/marinovharisan/Webmin-1.580---file-show.cgi-Manual-Remote-Command-Execution-Non-Metasploit-">	<img alt="stars" src="https://img.shields.io/github/stars/marinovharisan/Webmin-1.580---file-show.cgi-Manual-Remote-Command-Execution-Non-Metasploit-">
 
 ---
 ## CVE-2012-2661 (2012-06-22T14:55:00)
