@@ -101,6 +101,7 @@
 - [Quaerendir/cve-2026-99362-audit](https://github.com/Quaerendir/cve-2026-99362-audit)	<img alt="forks" src="https://img.shields.io/github/forks/Quaerendir/cve-2026-99362-audit">	<img alt="stars" src="https://img.shields.io/github/stars/Quaerendir/cve-2026-99362-audit">
 - [al00000000al/nfs2root_demo](https://github.com/al00000000al/nfs2root_demo)	<img alt="forks" src="https://img.shields.io/github/forks/al00000000al/nfs2root_demo">	<img alt="stars" src="https://img.shields.io/github/stars/al00000000al/nfs2root_demo">
 - [dinosn/CVE-2026-99362](https://github.com/dinosn/CVE-2026-99362)	<img alt="forks" src="https://img.shields.io/github/forks/dinosn/CVE-2026-99362">	<img alt="stars" src="https://img.shields.io/github/stars/dinosn/CVE-2026-99362">
+- [sirakshar-max/cve-2026-99362](https://github.com/sirakshar-max/cve-2026-99362)	<img alt="forks" src="https://img.shields.io/github/forks/sirakshar-max/cve-2026-99362">	<img alt="stars" src="https://img.shields.io/github/stars/sirakshar-max/cve-2026-99362">
 
 ---
 ## CVE-2026-99320 ()
@@ -4904,6 +4905,11 @@
 - [erberkan/CVE-2026-60004-PoC](https://github.com/erberkan/CVE-2026-60004-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/erberkan/CVE-2026-60004-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/erberkan/CVE-2026-60004-PoC">
 - [basesixtythree/B63-POC-CVE-2026-60004](https://github.com/basesixtythree/B63-POC-CVE-2026-60004)	<img alt="forks" src="https://img.shields.io/github/forks/basesixtythree/B63-POC-CVE-2026-60004">	<img alt="stars" src="https://img.shields.io/github/stars/basesixtythree/B63-POC-CVE-2026-60004">
 - [yym8538/CVE-2026-60004](https://github.com/yym8538/CVE-2026-60004)	<img alt="forks" src="https://img.shields.io/github/forks/yym8538/CVE-2026-60004">	<img alt="stars" src="https://img.shields.io/github/stars/yym8538/CVE-2026-60004">
+
+---
+## CVE-2026-60002 ()
+> 
+- [PedroAugOliveira/CVE-2026-60002](https://github.com/PedroAugOliveira/CVE-2026-60002)	<img alt="forks" src="https://img.shields.io/github/forks/PedroAugOliveira/CVE-2026-60002">	<img alt="stars" src="https://img.shields.io/github/stars/PedroAugOliveira/CVE-2026-60002">
 
 ---
 ## CVE-2026-600004 ()
@@ -10814,6 +10820,11 @@
 - [0xNode1337/CVE-2026-3098-POC](https://github.com/0xNode1337/CVE-2026-3098-POC)	<img alt="forks" src="https://img.shields.io/github/forks/0xNode1337/CVE-2026-3098-POC">	<img alt="stars" src="https://img.shields.io/github/stars/0xNode1337/CVE-2026-3098-POC">
 
 ---
+## CVE-2026-30956 ()
+> 
+- [Zwique/CVE-2026-30956](https://github.com/Zwique/CVE-2026-30956)	<img alt="forks" src="https://img.shields.io/github/forks/Zwique/CVE-2026-30956">	<img alt="stars" src="https://img.shields.io/github/stars/Zwique/CVE-2026-30956">
+
+---
 ## CVE-2026-30952 ()
 > 
 - [MorielHarush/CVE-2026-30952-PoC](https://github.com/MorielHarush/CVE-2026-30952-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/MorielHarush/CVE-2026-30952-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/MorielHarush/CVE-2026-30952-PoC">
@@ -10928,6 +10939,11 @@
 ## CVE-2026-30345 ()
 > 
 - [syphonetic/CVE-2026-30345](https://github.com/syphonetic/CVE-2026-30345)	<img alt="forks" src="https://img.shields.io/github/forks/syphonetic/CVE-2026-30345">	<img alt="stars" src="https://img.shields.io/github/stars/syphonetic/CVE-2026-30345">
+
+---
+## CVE-2026-30333 ()
+> 
+- [NazrinDuck/CVE-2026-30333](https://github.com/NazrinDuck/CVE-2026-30333)	<img alt="forks" src="https://img.shields.io/github/forks/NazrinDuck/CVE-2026-30333">	<img alt="stars" src="https://img.shields.io/github/stars/NazrinDuck/CVE-2026-30333">
 
 ---
 ## CVE-2026-30332 ()
@@ -15821,6 +15837,11 @@
 - [abraxas/CVE-2026-12793](https://github.com/abraxas/CVE-2026-12793)	<img alt="forks" src="https://img.shields.io/github/forks/abraxas/CVE-2026-12793">	<img alt="stars" src="https://img.shields.io/github/stars/abraxas/CVE-2026-12793">
 
 ---
+## CVE-2026-127750 ()
+> 
+- [protonnegativo/CVE-2026-127750](https://github.com/protonnegativo/CVE-2026-127750)	<img alt="forks" src="https://img.shields.io/github/forks/protonnegativo/CVE-2026-127750">	<img alt="stars" src="https://img.shields.io/github/stars/protonnegativo/CVE-2026-127750">
+
+---
 ## CVE-2026-1277 ()
 > 
 - [Sadaqaty/CVE-2026-1277](https://github.com/Sadaqaty/CVE-2026-1277)	<img alt="forks" src="https://img.shields.io/github/forks/Sadaqaty/CVE-2026-1277">	<img alt="stars" src="https://img.shields.io/github/stars/Sadaqaty/CVE-2026-1277">
@@ -16493,6 +16514,16 @@
 - [3jee/CVE-2026-120491](https://github.com/3jee/CVE-2026-120491)	<img alt="forks" src="https://img.shields.io/github/forks/3jee/CVE-2026-120491">	<img alt="stars" src="https://img.shields.io/github/stars/3jee/CVE-2026-120491">
 
 ---
+## CVE-2026-120438 ()
+> 
+- [googlesky/CVE-2026-120438](https://github.com/googlesky/CVE-2026-120438)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-120438">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-120438">
+
+---
+## CVE-2026-120435 ()
+> 
+- [googlesky/CVE-2026-120435](https://github.com/googlesky/CVE-2026-120435)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-120435">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-120435">
+
+---
 ## CVE-2026-120431 ()
 > 
 - [googlesky/CVE-2026-120431](https://github.com/googlesky/CVE-2026-120431)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-120431">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-120431">
@@ -16540,6 +16571,7 @@
 - [riabinov/CVE-2026-119977](https://github.com/riabinov/CVE-2026-119977)	<img alt="forks" src="https://img.shields.io/github/forks/riabinov/CVE-2026-119977">	<img alt="stars" src="https://img.shields.io/github/stars/riabinov/CVE-2026-119977">
 - [BugStealers/CVE-2026-119977](https://github.com/BugStealers/CVE-2026-119977)	<img alt="forks" src="https://img.shields.io/github/forks/BugStealers/CVE-2026-119977">	<img alt="stars" src="https://img.shields.io/github/stars/BugStealers/CVE-2026-119977">
 - [mehmet-emir-eroglu/CVE-2026-119977](https://github.com/mehmet-emir-eroglu/CVE-2026-119977)	<img alt="forks" src="https://img.shields.io/github/forks/mehmet-emir-eroglu/CVE-2026-119977">	<img alt="stars" src="https://img.shields.io/github/stars/mehmet-emir-eroglu/CVE-2026-119977">
+- [raoufmaklouf/CVE-2026-119977-PoC-](https://github.com/raoufmaklouf/CVE-2026-119977-PoC-)	<img alt="forks" src="https://img.shields.io/github/forks/raoufmaklouf/CVE-2026-119977-PoC-">	<img alt="stars" src="https://img.shields.io/github/stars/raoufmaklouf/CVE-2026-119977-PoC-">
 
 ---
 ## CVE-2026-119958 ()
@@ -17109,6 +17141,7 @@
 - [nu1170r007/java4shell](https://github.com/nu1170r007/java4shell)	<img alt="forks" src="https://img.shields.io/github/forks/nu1170r007/java4shell">	<img alt="stars" src="https://img.shields.io/github/stars/nu1170r007/java4shell">
 - [victorlarrubia/Java4Shell](https://github.com/victorlarrubia/Java4Shell)	<img alt="forks" src="https://img.shields.io/github/forks/victorlarrubia/Java4Shell">	<img alt="stars" src="https://img.shields.io/github/stars/victorlarrubia/Java4Shell">
 - [jburgess-r7/java4shell-teamcity-poc](https://github.com/jburgess-r7/java4shell-teamcity-poc)	<img alt="forks" src="https://img.shields.io/github/forks/jburgess-r7/java4shell-teamcity-poc">	<img alt="stars" src="https://img.shields.io/github/stars/jburgess-r7/java4shell-teamcity-poc">
+- [Oviainc/java4shell-check-ovia-inc](https://github.com/Oviainc/java4shell-check-ovia-inc)	<img alt="forks" src="https://img.shields.io/github/forks/Oviainc/java4shell-check-ovia-inc">	<img alt="stars" src="https://img.shields.io/github/stars/Oviainc/java4shell-check-ovia-inc">
 
 ---
 ## CVE-2026-114820 ()
@@ -17198,6 +17231,11 @@
 ## CVE-2026-11405 ()
 > 
 - [HORKimhab/CVE-2026-11405](https://github.com/HORKimhab/CVE-2026-11405)	<img alt="forks" src="https://img.shields.io/github/forks/HORKimhab/CVE-2026-11405">	<img alt="stars" src="https://img.shields.io/github/stars/HORKimhab/CVE-2026-11405">
+
+---
+## CVE-2026-113915 ()
+> 
+- [andrd3v/CVE-2026-113915](https://github.com/andrd3v/CVE-2026-113915)	<img alt="forks" src="https://img.shields.io/github/forks/andrd3v/CVE-2026-113915">	<img alt="stars" src="https://img.shields.io/github/stars/andrd3v/CVE-2026-113915">
 
 ---
 ## CVE-2026-113910 ()
@@ -17778,6 +17816,11 @@
 ## CVE-2026-109908 ()
 > 
 - [googlesky/CVE-2026-109908](https://github.com/googlesky/CVE-2026-109908)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-109908">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-109908">
+
+---
+## CVE-2026-109883 ()
+> 
+- [Z6ugl6u/elementor-cve-2026-109883-poc](https://github.com/Z6ugl6u/elementor-cve-2026-109883-poc)	<img alt="forks" src="https://img.shields.io/github/forks/Z6ugl6u/elementor-cve-2026-109883-poc">	<img alt="stars" src="https://img.shields.io/github/stars/Z6ugl6u/elementor-cve-2026-109883-poc">
 
 ---
 ## CVE-2026-109722 ()
@@ -18613,6 +18656,8 @@
 - [toasted-time-traveller/PHP2Shell_Analysis_Paper](https://github.com/toasted-time-traveller/PHP2Shell_Analysis_Paper)	<img alt="forks" src="https://img.shields.io/github/forks/toasted-time-traveller/PHP2Shell_Analysis_Paper">	<img alt="stars" src="https://img.shields.io/github/stars/toasted-time-traveller/PHP2Shell_Analysis_Paper">
 - [cveForge/CVE-2026-109618](https://github.com/cveForge/CVE-2026-109618)	<img alt="forks" src="https://img.shields.io/github/forks/cveForge/CVE-2026-109618">	<img alt="stars" src="https://img.shields.io/github/stars/cveForge/CVE-2026-109618">
 - [earlkun-ngga/ipeh](https://github.com/earlkun-ngga/ipeh)	<img alt="forks" src="https://img.shields.io/github/forks/earlkun-ngga/ipeh">	<img alt="stars" src="https://img.shields.io/github/stars/earlkun-ngga/ipeh">
+- [maxprog-svg/PHP2Shell-CVE-2026-109618-CVE-2026-109619](https://github.com/maxprog-svg/PHP2Shell-CVE-2026-109618-CVE-2026-109619)	<img alt="forks" src="https://img.shields.io/github/forks/maxprog-svg/PHP2Shell-CVE-2026-109618-CVE-2026-109619">	<img alt="stars" src="https://img.shields.io/github/stars/maxprog-svg/PHP2Shell-CVE-2026-109618-CVE-2026-109619">
+- [NewbieMt/php2shell-header-amplification-poc](https://github.com/NewbieMt/php2shell-header-amplification-poc)	<img alt="forks" src="https://img.shields.io/github/forks/NewbieMt/php2shell-header-amplification-poc">	<img alt="stars" src="https://img.shields.io/github/stars/NewbieMt/php2shell-header-amplification-poc">
 
 ---
 ## CVE-2026-10961 ()
@@ -19012,6 +19057,16 @@
 - [CompleTetech-Security/node-cve-2026-106069-check](https://github.com/CompleTetech-Security/node-cve-2026-106069-check)	<img alt="forks" src="https://img.shields.io/github/forks/CompleTetech-Security/node-cve-2026-106069-check">	<img alt="stars" src="https://img.shields.io/github/stars/CompleTetech-Security/node-cve-2026-106069-check">
 
 ---
+## CVE-2026-105968 ()
+> 
+- [oscerd/CVE-2026-105968](https://github.com/oscerd/CVE-2026-105968)	<img alt="forks" src="https://img.shields.io/github/forks/oscerd/CVE-2026-105968">	<img alt="stars" src="https://img.shields.io/github/stars/oscerd/CVE-2026-105968">
+
+---
+## CVE-2026-105966 ()
+> 
+- [oscerd/CVE-2026-105966](https://github.com/oscerd/CVE-2026-105966)	<img alt="forks" src="https://img.shields.io/github/forks/oscerd/CVE-2026-105966">	<img alt="stars" src="https://img.shields.io/github/stars/oscerd/CVE-2026-105966">
+
+---
 ## CVE-2026-105950 ()
 > 
 - [capivara-research/CVE-2026-105950](https://github.com/capivara-research/CVE-2026-105950)	<img alt="forks" src="https://img.shields.io/github/forks/capivara-research/CVE-2026-105950">	<img alt="stars" src="https://img.shields.io/github/stars/capivara-research/CVE-2026-105950">
@@ -19344,6 +19399,11 @@
 ## CVE-2026-103889 ()
 > 
 - [kayes817/CVE-2026-103889](https://github.com/kayes817/CVE-2026-103889)	<img alt="forks" src="https://img.shields.io/github/forks/kayes817/CVE-2026-103889">	<img alt="stars" src="https://img.shields.io/github/stars/kayes817/CVE-2026-103889">
+
+---
+## CVE-2026-103873 ()
+> 
+- [oscerd/CVE-2026-103873](https://github.com/oscerd/CVE-2026-103873)	<img alt="forks" src="https://img.shields.io/github/forks/oscerd/CVE-2026-103873">	<img alt="stars" src="https://img.shields.io/github/stars/oscerd/CVE-2026-103873">
 
 ---
 ## CVE-2026-103849 ()
