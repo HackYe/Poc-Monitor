@@ -1252,6 +1252,9 @@
 - [fixedbyreboot/CVE-2026-90436-POC](https://github.com/fixedbyreboot/CVE-2026-90436-POC)	<img alt="forks" src="https://img.shields.io/github/forks/fixedbyreboot/CVE-2026-90436-POC">	<img alt="stars" src="https://img.shields.io/github/stars/fixedbyreboot/CVE-2026-90436-POC">
 - [dinosn/axis-cve-2026-90436-lab-poc](https://github.com/dinosn/axis-cve-2026-90436-lab-poc)	<img alt="forks" src="https://img.shields.io/github/forks/dinosn/axis-cve-2026-90436-lab-poc">	<img alt="stars" src="https://img.shields.io/github/stars/dinosn/axis-cve-2026-90436-lab-poc">
 - [mprunet/axis1.4-cve-2026-90436-backport](https://github.com/mprunet/axis1.4-cve-2026-90436-backport)	<img alt="forks" src="https://img.shields.io/github/forks/mprunet/axis1.4-cve-2026-90436-backport">	<img alt="stars" src="https://img.shields.io/github/stars/mprunet/axis1.4-cve-2026-90436-backport">
+- [cveForge/CVE-2026-90436](https://github.com/cveForge/CVE-2026-90436)	<img alt="forks" src="https://img.shields.io/github/forks/cveForge/CVE-2026-90436">	<img alt="stars" src="https://img.shields.io/github/stars/cveForge/CVE-2026-90436">
+- [evenomn/CVE-2026-90436](https://github.com/evenomn/CVE-2026-90436)	<img alt="forks" src="https://img.shields.io/github/forks/evenomn/CVE-2026-90436">	<img alt="stars" src="https://img.shields.io/github/stars/evenomn/CVE-2026-90436">
+- [foxcornlab/confluence-axis-scanner](https://github.com/foxcornlab/confluence-axis-scanner)	<img alt="forks" src="https://img.shields.io/github/forks/foxcornlab/confluence-axis-scanner">	<img alt="stars" src="https://img.shields.io/github/stars/foxcornlab/confluence-axis-scanner">
 
 ---
 ## CVE-2026-9018 ()
@@ -4780,6 +4783,9 @@
 ## CVE-2026-61500 ()
 > 
 - [aramosf/CVE-2026-61500](https://github.com/aramosf/CVE-2026-61500)	<img alt="forks" src="https://img.shields.io/github/forks/aramosf/CVE-2026-61500">	<img alt="stars" src="https://img.shields.io/github/stars/aramosf/CVE-2026-61500">
+- [Nostraxiten/CVE-2026-61500](https://github.com/Nostraxiten/CVE-2026-61500)	<img alt="forks" src="https://img.shields.io/github/forks/Nostraxiten/CVE-2026-61500">	<img alt="stars" src="https://img.shields.io/github/stars/Nostraxiten/CVE-2026-61500">
+- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)	<img alt="forks" src="https://img.shields.io/github/forks/al4n4n/achilles-heel">	<img alt="stars" src="https://img.shields.io/github/stars/al4n4n/achilles-heel">
+- [foxcornlab/hfs-scanner](https://github.com/foxcornlab/hfs-scanner)	<img alt="forks" src="https://img.shields.io/github/forks/foxcornlab/hfs-scanner">	<img alt="stars" src="https://img.shields.io/github/stars/foxcornlab/hfs-scanner">
 
 ---
 ## CVE-2026-6145 ()
@@ -14704,6 +14710,11 @@
 - [D7EAD/CVE-2026-144437](https://github.com/D7EAD/CVE-2026-144437)	<img alt="forks" src="https://img.shields.io/github/forks/D7EAD/CVE-2026-144437">	<img alt="stars" src="https://img.shields.io/github/stars/D7EAD/CVE-2026-144437">
 
 ---
+## CVE-2026-144409 ()
+> 
+- [googlesky/CVE-2026-144409](https://github.com/googlesky/CVE-2026-144409)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-144409">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-144409">
+
+---
 ## CVE-2026-14440 ()
 > 
 - [Ghost-Bx1/Cloudflare-Exploits-CVE-2026-14440-CVE-2026-3125-CVE-2025-0651](https://github.com/Ghost-Bx1/Cloudflare-Exploits-CVE-2026-14440-CVE-2026-3125-CVE-2025-0651)	<img alt="forks" src="https://img.shields.io/github/forks/Ghost-Bx1/Cloudflare-Exploits-CVE-2026-14440-CVE-2026-3125-CVE-2025-0651">	<img alt="stars" src="https://img.shields.io/github/stars/Ghost-Bx1/Cloudflare-Exploits-CVE-2026-14440-CVE-2026-3125-CVE-2025-0651">
@@ -17516,6 +17527,11 @@
 ## CVE-2026-11450 ()
 > 
 - [Hunt-Benito/glinet-beryl-ax-triple-rce-cve-2026-11450-11451-11452-unauthenticated-root-on-travel-router](https://github.com/Hunt-Benito/glinet-beryl-ax-triple-rce-cve-2026-11450-11451-11452-unauthenticated-root-on-travel-router)	<img alt="forks" src="https://img.shields.io/github/forks/Hunt-Benito/glinet-beryl-ax-triple-rce-cve-2026-11450-11451-11452-unauthenticated-root-on-travel-router">	<img alt="stars" src="https://img.shields.io/github/stars/Hunt-Benito/glinet-beryl-ax-triple-rce-cve-2026-11450-11451-11452-unauthenticated-root-on-travel-router">
+
+---
+## CVE-2026-114432 ()
+> 
+- [5ilver-bullet/cve-2026-114432-lab](https://github.com/5ilver-bullet/cve-2026-114432-lab)	<img alt="forks" src="https://img.shields.io/github/forks/5ilver-bullet/cve-2026-114432-lab">	<img alt="stars" src="https://img.shields.io/github/stars/5ilver-bullet/cve-2026-114432-lab">
 
 ---
 ## CVE-2026-114202 ()
