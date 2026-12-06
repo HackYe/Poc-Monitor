@@ -1860,6 +1860,11 @@ use after free.
 - [WJNKAC/CVE-2019-2215-vivo-Y66i](https://github.com/WJNKAC/CVE-2019-2215-vivo-Y66i)	<img alt="forks" src="https://img.shields.io/github/forks/WJNKAC/CVE-2019-2215-vivo-Y66i">	<img alt="stars" src="https://img.shields.io/github/stars/WJNKAC/CVE-2019-2215-vivo-Y66i">
 
 ---
+## CVE-2019-2181 ()
+> 
+- [R0rt1z2/CVE-2019-2181-FireOS](https://github.com/R0rt1z2/CVE-2019-2181-FireOS)	<img alt="forks" src="https://img.shields.io/github/forks/R0rt1z2/CVE-2019-2181-FireOS">	<img alt="stars" src="https://img.shields.io/github/stars/R0rt1z2/CVE-2019-2181-FireOS">
+
+---
 ## CVE-2019-2115 ()
 > 
 - [Fred12301/CVE-2019-2115-Pixel-2-2-XL](https://github.com/Fred12301/CVE-2019-2115-Pixel-2-2-XL)	<img alt="forks" src="https://img.shields.io/github/forks/Fred12301/CVE-2019-2115-Pixel-2-2-XL">	<img alt="stars" src="https://img.shields.io/github/stars/Fred12301/CVE-2019-2115-Pixel-2-2-XL">
