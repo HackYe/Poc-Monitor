@@ -89,6 +89,7 @@
 ## CVE-2026-99490 ()
 > 
 - [Aoki-Shinshi/CVE-2026-99490](https://github.com/Aoki-Shinshi/CVE-2026-99490)	<img alt="forks" src="https://img.shields.io/github/forks/Aoki-Shinshi/CVE-2026-99490">	<img alt="stars" src="https://img.shields.io/github/stars/Aoki-Shinshi/CVE-2026-99490">
+- [Aoki-Shinshi/CVE-2026-99490](https://github.com/Aoki-Shinshi/CVE-2026-99490)	<img alt="forks" src="https://img.shields.io/github/forks/Aoki-Shinshi/CVE-2026-99490">	<img alt="stars" src="https://img.shields.io/github/stars/Aoki-Shinshi/CVE-2026-99490">
 
 ---
 ## CVE-2026-99489 ()
@@ -137,6 +138,12 @@
 ## CVE-2026-99273 ()
 > 
 - [googlesky/CVE-2026-99273](https://github.com/googlesky/CVE-2026-99273)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-99273">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-99273">
+
+---
+## CVE-2026-99235 ()
+> 
+- [FatBrother1/CVE-2026-99235-f171](https://github.com/FatBrother1/CVE-2026-99235-f171)	<img alt="forks" src="https://img.shields.io/github/forks/FatBrother1/CVE-2026-99235-f171">	<img alt="stars" src="https://img.shields.io/github/stars/FatBrother1/CVE-2026-99235-f171">
+- [Aoki-Shinshi/CVE-2026-99235](https://github.com/Aoki-Shinshi/CVE-2026-99235)	<img alt="forks" src="https://img.shields.io/github/forks/Aoki-Shinshi/CVE-2026-99235">	<img alt="stars" src="https://img.shields.io/github/stars/Aoki-Shinshi/CVE-2026-99235">
 
 ---
 ## CVE-2026-99233 ()
@@ -5912,6 +5919,7 @@
 - [Subtle-profound/ExtractKit-53361](https://github.com/Subtle-profound/ExtractKit-53361)	<img alt="forks" src="https://img.shields.io/github/forks/Subtle-profound/ExtractKit-53361">	<img alt="stars" src="https://img.shields.io/github/stars/Subtle-profound/ExtractKit-53361">
 - [woshigenm/CVE-2026-53361](https://github.com/woshigenm/CVE-2026-53361)	<img alt="forks" src="https://img.shields.io/github/forks/woshigenm/CVE-2026-53361">	<img alt="stars" src="https://img.shields.io/github/stars/woshigenm/CVE-2026-53361">
 - [woshigenm/CVE-2026-53361](https://github.com/woshigenm/CVE-2026-53361)	<img alt="forks" src="https://img.shields.io/github/forks/woshigenm/CVE-2026-53361">	<img alt="stars" src="https://img.shields.io/github/stars/woshigenm/CVE-2026-53361">
+- [fvhfn-ai/CVE-2026-53361](https://github.com/fvhfn-ai/CVE-2026-53361)	<img alt="forks" src="https://img.shields.io/github/forks/fvhfn-ai/CVE-2026-53361">	<img alt="stars" src="https://img.shields.io/github/stars/fvhfn-ai/CVE-2026-53361">
 
 ---
 ## CVE-2026-53360 ()
@@ -7868,6 +7876,7 @@
 - [Upphittare/vivo-pd2324-ghostlock-notes](https://github.com/Upphittare/vivo-pd2324-ghostlock-notes)	<img alt="forks" src="https://img.shields.io/github/forks/Upphittare/vivo-pd2324-ghostlock-notes">	<img alt="stars" src="https://img.shields.io/github/stars/Upphittare/vivo-pd2324-ghostlock-notes">
 - [jonrazta89/NewGhostTimer](https://github.com/jonrazta89/NewGhostTimer)	<img alt="forks" src="https://img.shields.io/github/forks/jonrazta89/NewGhostTimer">	<img alt="stars" src="https://img.shields.io/github/stars/jonrazta89/NewGhostTimer">
 - [Github-Oriented-Programmer/GhostLock-CVE-2026-43499-ZTE_A2322_4.19](https://github.com/Github-Oriented-Programmer/GhostLock-CVE-2026-43499-ZTE_A2322_4.19)	<img alt="forks" src="https://img.shields.io/github/forks/Github-Oriented-Programmer/GhostLock-CVE-2026-43499-ZTE_A2322_4.19">	<img alt="stars" src="https://img.shields.io/github/stars/Github-Oriented-Programmer/GhostLock-CVE-2026-43499-ZTE_A2322_4.19">
+- [Misaka-Zhao/CVE-2026-43499-NOP](https://github.com/Misaka-Zhao/CVE-2026-43499-NOP)	<img alt="forks" src="https://img.shields.io/github/forks/Misaka-Zhao/CVE-2026-43499-NOP">	<img alt="stars" src="https://img.shields.io/github/stars/Misaka-Zhao/CVE-2026-43499-NOP">
 
 ---
 ## CVE-2026-43494 ()

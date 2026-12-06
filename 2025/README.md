@@ -9883,6 +9883,7 @@
 - [Ghost-Bx1/TomcatPartialPUT-CVE-2025-24813](https://github.com/Ghost-Bx1/TomcatPartialPUT-CVE-2025-24813)	<img alt="forks" src="https://img.shields.io/github/forks/Ghost-Bx1/TomcatPartialPUT-CVE-2025-24813">	<img alt="stars" src="https://img.shields.io/github/stars/Ghost-Bx1/TomcatPartialPUT-CVE-2025-24813">
 - [Ghost-Bx1/cve-2025-24813-apache-tomcat-rce](https://github.com/Ghost-Bx1/cve-2025-24813-apache-tomcat-rce)	<img alt="forks" src="https://img.shields.io/github/forks/Ghost-Bx1/cve-2025-24813-apache-tomcat-rce">	<img alt="stars" src="https://img.shields.io/github/stars/Ghost-Bx1/cve-2025-24813-apache-tomcat-rce">
 - [alinaclark672377250/CVE-2025-24813](https://github.com/alinaclark672377250/CVE-2025-24813)	<img alt="forks" src="https://img.shields.io/github/forks/alinaclark672377250/CVE-2025-24813">	<img alt="stars" src="https://img.shields.io/github/stars/alinaclark672377250/CVE-2025-24813">
+- [wazuhuserwazuh-afk/CVE-2025-24813](https://github.com/wazuhuserwazuh-afk/CVE-2025-24813)	<img alt="forks" src="https://img.shields.io/github/forks/wazuhuserwazuh-afk/CVE-2025-24813">	<img alt="stars" src="https://img.shields.io/github/stars/wazuhuserwazuh-afk/CVE-2025-24813">
 
 ---
 ## CVE-2025-24801 ()
