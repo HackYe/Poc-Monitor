@@ -3677,6 +3677,11 @@
 - [HORKimhab/CVE-2026-6857](https://github.com/HORKimhab/CVE-2026-6857)	<img alt="forks" src="https://img.shields.io/github/forks/HORKimhab/CVE-2026-6857">	<img alt="stars" src="https://img.shields.io/github/stars/HORKimhab/CVE-2026-6857">
 
 ---
+## CVE-2026-68548 ()
+> 
+- [googlesky/CVE-2026-68548](https://github.com/googlesky/CVE-2026-68548)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-68548">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-68548">
+
+---
 ## CVE-2026-68524 ()
 > 
 - [fixedbyreboot/CVE-2026-68524-POC](https://github.com/fixedbyreboot/CVE-2026-68524-POC)	<img alt="forks" src="https://img.shields.io/github/forks/fixedbyreboot/CVE-2026-68524-POC">	<img alt="stars" src="https://img.shields.io/github/stars/fixedbyreboot/CVE-2026-68524-POC">
@@ -19996,6 +20001,11 @@
 ## CVE-2026-103355 ()
 > 
 - [Hassham1/CVE-2026-103355-unlimited-elements-sqli-poc](https://github.com/Hassham1/CVE-2026-103355-unlimited-elements-sqli-poc)	<img alt="forks" src="https://img.shields.io/github/forks/Hassham1/CVE-2026-103355-unlimited-elements-sqli-poc">	<img alt="stars" src="https://img.shields.io/github/stars/Hassham1/CVE-2026-103355-unlimited-elements-sqli-poc">
+
+---
+## CVE-2026-103085 ()
+> 
+- [pjdelgadov/CVE-2026-103085-WP-User-Manager](https://github.com/pjdelgadov/CVE-2026-103085-WP-User-Manager)	<img alt="forks" src="https://img.shields.io/github/forks/pjdelgadov/CVE-2026-103085-WP-User-Manager">	<img alt="stars" src="https://img.shields.io/github/stars/pjdelgadov/CVE-2026-103085-WP-User-Manager">
 
 ---
 ## CVE-2026-103039 ()
