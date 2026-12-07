@@ -1858,6 +1858,10 @@ use after free.
 - [FDLAlfrid/odin-od105-devkit](https://github.com/FDLAlfrid/odin-od105-devkit)	<img alt="forks" src="https://img.shields.io/github/forks/FDLAlfrid/odin-od105-devkit">	<img alt="stars" src="https://img.shields.io/github/stars/FDLAlfrid/odin-od105-devkit">
 - [RxinnotRstar/CVE-2019-2215-ForMIpad4](https://github.com/RxinnotRstar/CVE-2019-2215-ForMIpad4)	<img alt="forks" src="https://img.shields.io/github/forks/RxinnotRstar/CVE-2019-2215-ForMIpad4">	<img alt="stars" src="https://img.shields.io/github/stars/RxinnotRstar/CVE-2019-2215-ForMIpad4">
 - [WJNKAC/CVE-2019-2215-vivo-Y66i](https://github.com/WJNKAC/CVE-2019-2215-vivo-Y66i)	<img alt="forks" src="https://img.shields.io/github/forks/WJNKAC/CVE-2019-2215-vivo-Y66i">	<img alt="stars" src="https://img.shields.io/github/stars/WJNKAC/CVE-2019-2215-vivo-Y66i">
+- [PerDaw/CVE-2019-2215-Samsung-SM-G930F](https://github.com/PerDaw/CVE-2019-2215-Samsung-SM-G930F)	<img alt="forks" src="https://img.shields.io/github/forks/PerDaw/CVE-2019-2215-Samsung-SM-G930F">	<img alt="stars" src="https://img.shields.io/github/stars/PerDaw/CVE-2019-2215-Samsung-SM-G930F">
+- [RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI](https://github.com/RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI)	<img alt="forks" src="https://img.shields.io/github/forks/RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI">	<img alt="stars" src="https://img.shields.io/github/stars/RxinnotRstar/CVE-2019-2215-ForMIpad4-NEW-GUI">
+- [Swcct553/shv34-root](https://github.com/Swcct553/shv34-root)	<img alt="forks" src="https://img.shields.io/github/forks/Swcct553/shv34-root">	<img alt="stars" src="https://img.shields.io/github/stars/Swcct553/shv34-root">
+- [neohob/odinroot](https://github.com/neohob/odinroot)	<img alt="forks" src="https://img.shields.io/github/forks/neohob/odinroot">	<img alt="stars" src="https://img.shields.io/github/stars/neohob/odinroot">
 
 ---
 ## CVE-2019-2181 ()
@@ -3843,6 +3847,7 @@ use after free.
 - [NatteeSetobol/CVE-2019-0567-MS-Edge](https://github.com/NatteeSetobol/CVE-2019-0567-MS-Edge)	<img alt="forks" src="https://img.shields.io/github/forks/NatteeSetobol/CVE-2019-0567-MS-Edge">	<img alt="stars" src="https://img.shields.io/github/stars/NatteeSetobol/CVE-2019-0567-MS-Edge">
 - [ommadawn46/chakra-type-confusions](https://github.com/ommadawn46/chakra-type-confusions)	<img alt="forks" src="https://img.shields.io/github/forks/ommadawn46/chakra-type-confusions">	<img alt="stars" src="https://img.shields.io/github/stars/ommadawn46/chakra-type-confusions">
 - [jamezx32/CVE-2019-0567](https://github.com/jamezx32/CVE-2019-0567)	<img alt="forks" src="https://img.shields.io/github/forks/jamezx32/CVE-2019-0567">	<img alt="stars" src="https://img.shields.io/github/stars/jamezx32/CVE-2019-0567">
+- [00xAuto/MSEdge-CVE-2019-0567-Type-Confusion](https://github.com/00xAuto/MSEdge-CVE-2019-0567-Type-Confusion)	<img alt="forks" src="https://img.shields.io/github/forks/00xAuto/MSEdge-CVE-2019-0567-Type-Confusion">	<img alt="stars" src="https://img.shields.io/github/stars/00xAuto/MSEdge-CVE-2019-0567-Type-Confusion">
 
 ---
 ## CVE-2019-0257 (2019-02-15T18:29:00)

@@ -8788,6 +8788,7 @@
 - [alinaclark672377250/CVE-2025-29927-POC](https://github.com/alinaclark672377250/CVE-2025-29927-POC)	<img alt="forks" src="https://img.shields.io/github/forks/alinaclark672377250/CVE-2025-29927-POC">	<img alt="stars" src="https://img.shields.io/github/stars/alinaclark672377250/CVE-2025-29927-POC">
 - [gabrielchv/seguranca-informacao-cve-2025-29927](https://github.com/gabrielchv/seguranca-informacao-cve-2025-29927)	<img alt="forks" src="https://img.shields.io/github/forks/gabrielchv/seguranca-informacao-cve-2025-29927">	<img alt="stars" src="https://img.shields.io/github/stars/gabrielchv/seguranca-informacao-cve-2025-29927">
 - [dante2798/nextjs-cve-2025-29927-lab](https://github.com/dante2798/nextjs-cve-2025-29927-lab)	<img alt="forks" src="https://img.shields.io/github/forks/dante2798/nextjs-cve-2025-29927-lab">	<img alt="stars" src="https://img.shields.io/github/stars/dante2798/nextjs-cve-2025-29927-lab">
+- [Tw0side/cve-2025-29927-lab](https://github.com/Tw0side/cve-2025-29927-lab)	<img alt="forks" src="https://img.shields.io/github/forks/Tw0side/cve-2025-29927-lab">	<img alt="stars" src="https://img.shields.io/github/stars/Tw0side/cve-2025-29927-lab">
 
 ---
 ## CVE-2025-29891 ()
