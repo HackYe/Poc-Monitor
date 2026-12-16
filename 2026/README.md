@@ -2202,6 +2202,7 @@
 ## CVE-2026-83529 ()
 > 
 - [im0xfay/CVE-2026-83529-FEU](https://github.com/im0xfay/CVE-2026-83529-FEU)	<img alt="forks" src="https://img.shields.io/github/forks/im0xfay/CVE-2026-83529-FEU">	<img alt="stars" src="https://img.shields.io/github/stars/im0xfay/CVE-2026-83529-FEU">
+- [theopaid/Front-End-Users-CVE-2026-83529-Scanner-Exploit](https://github.com/theopaid/Front-End-Users-CVE-2026-83529-Scanner-Exploit)	<img alt="forks" src="https://img.shields.io/github/forks/theopaid/Front-End-Users-CVE-2026-83529-Scanner-Exploit">	<img alt="stars" src="https://img.shields.io/github/stars/theopaid/Front-End-Users-CVE-2026-83529-Scanner-Exploit">
 
 ---
 ## CVE-2026-8347 ()
@@ -15446,6 +15447,22 @@
 - [elmatador27/cve-2026-142748-nemesiis-check](https://github.com/elmatador27/cve-2026-142748-nemesiis-check)	<img alt="forks" src="https://img.shields.io/github/forks/elmatador27/cve-2026-142748-nemesiis-check">	<img alt="stars" src="https://img.shields.io/github/stars/elmatador27/cve-2026-142748-nemesiis-check">
 - [Sable-Research/CVE-2026-142748-Analysis](https://github.com/Sable-Research/CVE-2026-142748-Analysis)	<img alt="forks" src="https://img.shields.io/github/forks/Sable-Research/CVE-2026-142748-Analysis">	<img alt="stars" src="https://img.shields.io/github/stars/Sable-Research/CVE-2026-142748-Analysis">
 - [ITCS-GROUP-s-r-o/NemesIIS-CVE-2026-142748-](https://github.com/ITCS-GROUP-s-r-o/NemesIIS-CVE-2026-142748-)	<img alt="forks" src="https://img.shields.io/github/forks/ITCS-GROUP-s-r-o/NemesIIS-CVE-2026-142748-">	<img alt="stars" src="https://img.shields.io/github/stars/ITCS-GROUP-s-r-o/NemesIIS-CVE-2026-142748-">
+- [VeeamCoder/iis-dec2026-cve-hunting](https://github.com/VeeamCoder/iis-dec2026-cve-hunting)	<img alt="forks" src="https://img.shields.io/github/forks/VeeamCoder/iis-dec2026-cve-hunting">	<img alt="stars" src="https://img.shields.io/github/stars/VeeamCoder/iis-dec2026-cve-hunting">
+- [ParsaSmahmoudi/BAHMAN](https://github.com/ParsaSmahmoudi/BAHMAN)	<img alt="forks" src="https://img.shields.io/github/forks/ParsaSmahmoudi/BAHMAN">	<img alt="stars" src="https://img.shields.io/github/stars/ParsaSmahmoudi/BAHMAN">
+- [BDSuspiciouS/IIS-Check](https://github.com/BDSuspiciouS/IIS-Check)	<img alt="forks" src="https://img.shields.io/github/forks/BDSuspiciouS/IIS-Check">	<img alt="stars" src="https://img.shields.io/github/stars/BDSuspiciouS/IIS-Check">
+- [tangxiaofeng7/CVE-2026-142748-NemesIIS](https://github.com/tangxiaofeng7/CVE-2026-142748-NemesIIS)	<img alt="forks" src="https://img.shields.io/github/forks/tangxiaofeng7/CVE-2026-142748-NemesIIS">	<img alt="stars" src="https://img.shields.io/github/stars/tangxiaofeng7/CVE-2026-142748-NemesIIS">
+- [L33t33L/NemesIIS-CVE-2026-142748-Honeypot](https://github.com/L33t33L/NemesIIS-CVE-2026-142748-Honeypot)	<img alt="forks" src="https://img.shields.io/github/forks/L33t33L/NemesIIS-CVE-2026-142748-Honeypot">	<img alt="stars" src="https://img.shields.io/github/stars/L33t33L/NemesIIS-CVE-2026-142748-Honeypot">
+- [cumakurt/nemesscan](https://github.com/cumakurt/nemesscan)	<img alt="forks" src="https://img.shields.io/github/forks/cumakurt/nemesscan">	<img alt="stars" src="https://img.shields.io/github/stars/cumakurt/nemesscan">
+- [cuiwenyuan/DotNet.NemesIIS.Hot.Fix](https://github.com/cuiwenyuan/DotNet.NemesIIS.Hot.Fix)	<img alt="forks" src="https://img.shields.io/github/forks/cuiwenyuan/DotNet.NemesIIS.Hot.Fix">	<img alt="stars" src="https://img.shields.io/github/stars/cuiwenyuan/DotNet.NemesIIS.Hot.Fix">
+- [amuting/f-2026121011204945898](https://github.com/amuting/f-2026121011204945898)	<img alt="forks" src="https://img.shields.io/github/forks/amuting/f-2026121011204945898">	<img alt="stars" src="https://img.shields.io/github/stars/amuting/f-2026121011204945898">
+- [0xahmetcan/nemesiis-wazuh-detection-lab](https://github.com/0xahmetcan/nemesiis-wazuh-detection-lab)	<img alt="forks" src="https://img.shields.io/github/forks/0xahmetcan/nemesiis-wazuh-detection-lab">	<img alt="stars" src="https://img.shields.io/github/stars/0xahmetcan/nemesiis-wazuh-detection-lab">
+- [pjcampbe11/nemesiis-detection](https://github.com/pjcampbe11/nemesiis-detection)	<img alt="forks" src="https://img.shields.io/github/forks/pjcampbe11/nemesiis-detection">	<img alt="stars" src="https://img.shields.io/github/stars/pjcampbe11/nemesiis-detection">
+- [axoncs/IIS2heal](https://github.com/axoncs/IIS2heal)	<img alt="forks" src="https://img.shields.io/github/forks/axoncs/IIS2heal">	<img alt="stars" src="https://img.shields.io/github/stars/axoncs/IIS2heal">
+- [navid-alizadeh-v/Velociraptor-NemesIIS-Inventory](https://github.com/navid-alizadeh-v/Velociraptor-NemesIIS-Inventory)	<img alt="forks" src="https://img.shields.io/github/forks/navid-alizadeh-v/Velociraptor-NemesIIS-Inventory">	<img alt="stars" src="https://img.shields.io/github/stars/navid-alizadeh-v/Velociraptor-NemesIIS-Inventory">
+- [emnsec/emn-iis-threat-scanner](https://github.com/emnsec/emn-iis-threat-scanner)	<img alt="forks" src="https://img.shields.io/github/forks/emnsec/emn-iis-threat-scanner">	<img alt="stars" src="https://img.shields.io/github/stars/emnsec/emn-iis-threat-scanner">
+- [trueTKactual/nemesiis-mitigation-kit](https://github.com/trueTKactual/nemesiis-mitigation-kit)	<img alt="forks" src="https://img.shields.io/github/forks/trueTKactual/nemesiis-mitigation-kit">	<img alt="stars" src="https://img.shields.io/github/stars/trueTKactual/nemesiis-mitigation-kit">
+- [aydinmesut1923/nemesiis-response-kit](https://github.com/aydinmesut1923/nemesiis-response-kit)	<img alt="forks" src="https://img.shields.io/github/forks/aydinmesut1923/nemesiis-response-kit">	<img alt="stars" src="https://img.shields.io/github/stars/aydinmesut1923/nemesiis-response-kit">
+- [IAmLegionVaal/NemesIIS-CVE-2026-142748](https://github.com/IAmLegionVaal/NemesIIS-CVE-2026-142748)	<img alt="forks" src="https://img.shields.io/github/forks/IAmLegionVaal/NemesIIS-CVE-2026-142748">	<img alt="stars" src="https://img.shields.io/github/stars/IAmLegionVaal/NemesIIS-CVE-2026-142748">
 
 ---
 ## CVE-2026-142700 ()
@@ -15575,6 +15592,8 @@
 - [foxcornlab/vite-scanner](https://github.com/foxcornlab/vite-scanner)	<img alt="forks" src="https://img.shields.io/github/forks/foxcornlab/vite-scanner">	<img alt="stars" src="https://img.shields.io/github/stars/foxcornlab/vite-scanner">
 - [achrafzaryouh/CVE-2026-140097](https://github.com/achrafzaryouh/CVE-2026-140097)	<img alt="forks" src="https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-140097">	<img alt="stars" src="https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-140097">
 - [elmatador27/cve-2026-140097-vite-check](https://github.com/elmatador27/cve-2026-140097-vite-check)	<img alt="forks" src="https://img.shields.io/github/forks/elmatador27/cve-2026-140097-vite-check">	<img alt="stars" src="https://img.shields.io/github/stars/elmatador27/cve-2026-140097-vite-check">
+- [lazywack/vite-CVE-2026-140097-POC](https://github.com/lazywack/vite-CVE-2026-140097-POC)	<img alt="forks" src="https://img.shields.io/github/forks/lazywack/vite-CVE-2026-140097-POC">	<img alt="stars" src="https://img.shields.io/github/stars/lazywack/vite-CVE-2026-140097-POC">
+- [al4n4n/achilles-heel](https://github.com/al4n4n/achilles-heel)	<img alt="forks" src="https://img.shields.io/github/forks/al4n4n/achilles-heel">	<img alt="stars" src="https://img.shields.io/github/stars/al4n4n/achilles-heel">
 
 ---
 ## CVE-2026-139978 ()
@@ -16877,9 +16896,19 @@
 - [piecar21/CVE-2026-1277](https://github.com/piecar21/CVE-2026-1277)	<img alt="forks" src="https://img.shields.io/github/forks/piecar21/CVE-2026-1277">	<img alt="stars" src="https://img.shields.io/github/stars/piecar21/CVE-2026-1277">
 
 ---
+## CVE-2026-127507 ()
+> 
+- [dinosn/CVE-2026-127507](https://github.com/dinosn/CVE-2026-127507)	<img alt="forks" src="https://img.shields.io/github/forks/dinosn/CVE-2026-127507">	<img alt="stars" src="https://img.shields.io/github/stars/dinosn/CVE-2026-127507">
+- [achrafzaryouh/CVE-2026-127507](https://github.com/achrafzaryouh/CVE-2026-127507)	<img alt="forks" src="https://img.shields.io/github/forks/achrafzaryouh/CVE-2026-127507">	<img alt="stars" src="https://img.shields.io/github/stars/achrafzaryouh/CVE-2026-127507">
+- [Quaerendir/cve-2026-127507-oracle24shell-audit](https://github.com/Quaerendir/cve-2026-127507-oracle24shell-audit)	<img alt="forks" src="https://img.shields.io/github/forks/Quaerendir/cve-2026-127507-oracle24shell-audit">	<img alt="stars" src="https://img.shields.io/github/stars/Quaerendir/cve-2026-127507-oracle24shell-audit">
+- [bdziyi/CVE-2026-127507](https://github.com/bdziyi/CVE-2026-127507)	<img alt="forks" src="https://img.shields.io/github/forks/bdziyi/CVE-2026-127507">	<img alt="stars" src="https://img.shields.io/github/stars/bdziyi/CVE-2026-127507">
+- [ProbiusOfficial/CVE-2026-127507](https://github.com/ProbiusOfficial/CVE-2026-127507)	<img alt="forks" src="https://img.shields.io/github/forks/ProbiusOfficial/CVE-2026-127507">	<img alt="stars" src="https://img.shields.io/github/stars/ProbiusOfficial/CVE-2026-127507">
+
+---
 ## CVE-2026-127227 ()
 > 
 - [Snizi/CVE-2026-127227-Exploitation-Guide](https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide)	<img alt="forks" src="https://img.shields.io/github/forks/Snizi/CVE-2026-127227-Exploitation-Guide">	<img alt="stars" src="https://img.shields.io/github/stars/Snizi/CVE-2026-127227-Exploitation-Guide">
+- [dinosn/CVE-2026-127227](https://github.com/dinosn/CVE-2026-127227)	<img alt="forks" src="https://img.shields.io/github/forks/dinosn/CVE-2026-127227">	<img alt="stars" src="https://img.shields.io/github/stars/dinosn/CVE-2026-127227">
 
 ---
 ## CVE-2026-127222 ()
