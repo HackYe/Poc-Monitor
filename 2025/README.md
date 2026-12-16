@@ -8792,6 +8792,13 @@
 - [dante2798/nextjs-cve-2025-29927-lab](https://github.com/dante2798/nextjs-cve-2025-29927-lab)	<img alt="forks" src="https://img.shields.io/github/forks/dante2798/nextjs-cve-2025-29927-lab">	<img alt="stars" src="https://img.shields.io/github/stars/dante2798/nextjs-cve-2025-29927-lab">
 - [Tw0side/cve-2025-29927-lab](https://github.com/Tw0side/cve-2025-29927-lab)	<img alt="forks" src="https://img.shields.io/github/forks/Tw0side/cve-2025-29927-lab">	<img alt="stars" src="https://img.shields.io/github/stars/Tw0side/cve-2025-29927-lab">
 - [Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927](https://github.com/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927)	<img alt="forks" src="https://img.shields.io/github/forks/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927">	<img alt="stars" src="https://img.shields.io/github/stars/Afrika-Vuln-Lab/js-web-nextjs-cve-2025-29927">
+- [elmatador27/cve-2025-29927-nextjs-check](https://github.com/elmatador27/cve-2025-29927-nextjs-check)	<img alt="forks" src="https://img.shields.io/github/forks/elmatador27/cve-2025-29927-nextjs-check">	<img alt="stars" src="https://img.shields.io/github/stars/elmatador27/cve-2025-29927-nextjs-check">
+- [zColdWater/vibeshield-cli](https://github.com/zColdWater/vibeshield-cli)	<img alt="forks" src="https://img.shields.io/github/forks/zColdWater/vibeshield-cli">	<img alt="stars" src="https://img.shields.io/github/stars/zColdWater/vibeshield-cli">
+- [Renzo2812/ethical-hacking-grupo6](https://github.com/Renzo2812/ethical-hacking-grupo6)	<img alt="forks" src="https://img.shields.io/github/forks/Renzo2812/ethical-hacking-grupo6">	<img alt="stars" src="https://img.shields.io/github/stars/Renzo2812/ethical-hacking-grupo6">
+- [gabrielchv/trabalho-seguranca-cve-2025-29927](https://github.com/gabrielchv/trabalho-seguranca-cve-2025-29927)	<img alt="forks" src="https://img.shields.io/github/forks/gabrielchv/trabalho-seguranca-cve-2025-29927">	<img alt="stars" src="https://img.shields.io/github/stars/gabrielchv/trabalho-seguranca-cve-2025-29927">
+- [Seif-Abdelhamid/nextjs-middleware-bypass-lab](https://github.com/Seif-Abdelhamid/nextjs-middleware-bypass-lab)	<img alt="forks" src="https://img.shields.io/github/forks/Seif-Abdelhamid/nextjs-middleware-bypass-lab">	<img alt="stars" src="https://img.shields.io/github/stars/Seif-Abdelhamid/nextjs-middleware-bypass-lab">
+- [bruno-soares-meerkat/shield-canary](https://github.com/bruno-soares-meerkat/shield-canary)	<img alt="forks" src="https://img.shields.io/github/forks/bruno-soares-meerkat/shield-canary">	<img alt="stars" src="https://img.shields.io/github/stars/bruno-soares-meerkat/shield-canary">
+- [Hacck3y/CVE-2025-29927-POC](https://github.com/Hacck3y/CVE-2025-29927-POC)	<img alt="forks" src="https://img.shields.io/github/forks/Hacck3y/CVE-2025-29927-POC">	<img alt="stars" src="https://img.shields.io/github/stars/Hacck3y/CVE-2025-29927-POC">
 
 ---
 ## CVE-2025-29891 ()
@@ -10824,6 +10831,7 @@
 - [Ghost-Bx1/cve-2025-1974-ingress-nginx-rce](https://github.com/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce)	<img alt="forks" src="https://img.shields.io/github/forks/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce">	<img alt="stars" src="https://img.shields.io/github/stars/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce">
 - [Ghost-Bx1/cve-2025-1974-ingress-nginx-rce](https://github.com/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce)	<img alt="forks" src="https://img.shields.io/github/forks/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce">	<img alt="stars" src="https://img.shields.io/github/stars/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce">
 - [Jonathan1010/CVE-2025-1974](https://github.com/Jonathan1010/CVE-2025-1974)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2025-1974">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2025-1974">
+- [y0gesh-verma/Blackash-CVE-2025-1974](https://github.com/y0gesh-verma/Blackash-CVE-2025-1974)	<img alt="forks" src="https://img.shields.io/github/forks/y0gesh-verma/Blackash-CVE-2025-1974">	<img alt="stars" src="https://img.shields.io/github/stars/y0gesh-verma/Blackash-CVE-2025-1974">
 
 ---
 ## CVE-2025-1913 ()
