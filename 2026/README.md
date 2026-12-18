@@ -15032,12 +15032,16 @@
 ## CVE-2026-151113 ()
 > 
 - [CyberTuz/CVE-2026-151113](https://github.com/CyberTuz/CVE-2026-151113)	<img alt="forks" src="https://img.shields.io/github/forks/CyberTuz/CVE-2026-151113">	<img alt="stars" src="https://img.shields.io/github/stars/CyberTuz/CVE-2026-151113">
+- [Anton-Barinov/php2shell-patches](https://github.com/Anton-Barinov/php2shell-patches)	<img alt="forks" src="https://img.shields.io/github/forks/Anton-Barinov/php2shell-patches">	<img alt="stars" src="https://img.shields.io/github/stars/Anton-Barinov/php2shell-patches">
+- [TheGoauld/php-errdoc-check](https://github.com/TheGoauld/php-errdoc-check)	<img alt="forks" src="https://img.shields.io/github/forks/TheGoauld/php-errdoc-check">	<img alt="stars" src="https://img.shields.io/github/stars/TheGoauld/php-errdoc-check">
 
 ---
 ## CVE-2026-151070 ()
 > 
 - [an00byss/php-CVE-2026-151070-checker](https://github.com/an00byss/php-CVE-2026-151070-checker)	<img alt="forks" src="https://img.shields.io/github/forks/an00byss/php-CVE-2026-151070-checker">	<img alt="stars" src="https://img.shields.io/github/stars/an00byss/php-CVE-2026-151070-checker">
 - [0xVyper/CVE-2026-151070-PoC](https://github.com/0xVyper/CVE-2026-151070-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/0xVyper/CVE-2026-151070-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/0xVyper/CVE-2026-151070-PoC">
+- [Anton-Barinov/php2shell-patches](https://github.com/Anton-Barinov/php2shell-patches)	<img alt="forks" src="https://img.shields.io/github/forks/Anton-Barinov/php2shell-patches">	<img alt="stars" src="https://img.shields.io/github/stars/Anton-Barinov/php2shell-patches">
+- [centillex-labs/phpdec2026scan](https://github.com/centillex-labs/phpdec2026scan)	<img alt="forks" src="https://img.shields.io/github/forks/centillex-labs/phpdec2026scan">	<img alt="stars" src="https://img.shields.io/github/stars/centillex-labs/phpdec2026scan">
 
 ---
 ## CVE-2026-150704 ()
@@ -15048,6 +15052,7 @@
 ## CVE-2026-150630 ()
 > 
 - [Attack-Phantom/php-cve-2026-150630-150691-repro](https://github.com/Attack-Phantom/php-cve-2026-150630-150691-repro)	<img alt="forks" src="https://img.shields.io/github/forks/Attack-Phantom/php-cve-2026-150630-150691-repro">	<img alt="stars" src="https://img.shields.io/github/stars/Attack-Phantom/php-cve-2026-150630-150691-repro">
+- [Anton-Barinov/php2shell-patches](https://github.com/Anton-Barinov/php2shell-patches)	<img alt="forks" src="https://img.shields.io/github/forks/Anton-Barinov/php2shell-patches">	<img alt="stars" src="https://img.shields.io/github/stars/Anton-Barinov/php2shell-patches">
 
 ---
 ## CVE-2026-150603 ()
@@ -15073,6 +15078,11 @@
 ## CVE-2026-150359 ()
 > 
 - [D7EAD/CVE-2026-150359](https://github.com/D7EAD/CVE-2026-150359)	<img alt="forks" src="https://img.shields.io/github/forks/D7EAD/CVE-2026-150359">	<img alt="stars" src="https://img.shields.io/github/stars/D7EAD/CVE-2026-150359">
+
+---
+## CVE-2026-150239 ()
+> 
+- [googlesky/CVE-2026-150239](https://github.com/googlesky/CVE-2026-150239)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-150239">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-150239">
 
 ---
 ## CVE-2026-150232 ()
@@ -15198,6 +15208,11 @@
 - [dexteon/CVE-2026-147577-poc](https://github.com/dexteon/CVE-2026-147577-poc)	<img alt="forks" src="https://img.shields.io/github/forks/dexteon/CVE-2026-147577-poc">	<img alt="stars" src="https://img.shields.io/github/stars/dexteon/CVE-2026-147577-poc">
 - [hashgraph-online/cve-2026-147577-fortimanager-auth-bypass](https://github.com/hashgraph-online/cve-2026-147577-fortimanager-auth-bypass)	<img alt="forks" src="https://img.shields.io/github/forks/hashgraph-online/cve-2026-147577-fortimanager-auth-bypass">	<img alt="stars" src="https://img.shields.io/github/stars/hashgraph-online/cve-2026-147577-fortimanager-auth-bypass">
 - [ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste](https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste)	<img alt="forks" src="https://img.shields.io/github/forks/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste">	<img alt="stars" src="https://img.shields.io/github/stars/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste">
+
+---
+## CVE-2026-147536 ()
+> 
+- [mda1r/CVE-2026-147536](https://github.com/mda1r/CVE-2026-147536)	<img alt="forks" src="https://img.shields.io/github/forks/mda1r/CVE-2026-147536">	<img alt="stars" src="https://img.shields.io/github/stars/mda1r/CVE-2026-147536">
 
 ---
 ## CVE-2026-147017 ()
@@ -15421,6 +15436,11 @@
 ## CVE-2026-143951 ()
 > 
 - [suominen/CVE-2026-143951](https://github.com/suominen/CVE-2026-143951)	<img alt="forks" src="https://img.shields.io/github/forks/suominen/CVE-2026-143951">	<img alt="stars" src="https://img.shields.io/github/stars/suominen/CVE-2026-143951">
+
+---
+## CVE-2026-143945 ()
+> 
+- [badrelhouari/cve-2026-143945](https://github.com/badrelhouari/cve-2026-143945)	<img alt="forks" src="https://img.shields.io/github/forks/badrelhouari/cve-2026-143945">	<img alt="stars" src="https://img.shields.io/github/stars/badrelhouari/cve-2026-143945">
 
 ---
 ## CVE-2026-14382 ()
@@ -18605,6 +18625,11 @@
 ## CVE-2026-115463 ()
 > 
 - [googlesky/CVE-2026-115463](https://github.com/googlesky/CVE-2026-115463)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-115463">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-115463">
+
+---
+## CVE-2026-115422 ()
+> 
+- [sweetpotatohack/CVE-2026-115422](https://github.com/sweetpotatohack/CVE-2026-115422)	<img alt="forks" src="https://img.shields.io/github/forks/sweetpotatohack/CVE-2026-115422">	<img alt="stars" src="https://img.shields.io/github/stars/sweetpotatohack/CVE-2026-115422">
 
 ---
 ## CVE-2026-115411 ()
