@@ -169,6 +169,7 @@
 - [xiaohainb666/cve-2026-99235-vivo6.12](https://github.com/xiaohainb666/cve-2026-99235-vivo6.12)	<img alt="forks" src="https://img.shields.io/github/forks/xiaohainb666/cve-2026-99235-vivo6.12">	<img alt="stars" src="https://img.shields.io/github/stars/xiaohainb666/cve-2026-99235-vivo6.12">
 - [Type010/tracing-cve-2026-99235](https://github.com/Type010/tracing-cve-2026-99235)	<img alt="forks" src="https://img.shields.io/github/forks/Type010/tracing-cve-2026-99235">	<img alt="stars" src="https://img.shields.io/github/stars/Type010/tracing-cve-2026-99235">
 - [Yunnijian/CVE-2026-99235](https://github.com/Yunnijian/CVE-2026-99235)	<img alt="forks" src="https://img.shields.io/github/forks/Yunnijian/CVE-2026-99235">	<img alt="stars" src="https://img.shields.io/github/stars/Yunnijian/CVE-2026-99235">
+- [MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra](https://github.com/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra)	<img alt="forks" src="https://img.shields.io/github/forks/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra">	<img alt="stars" src="https://img.shields.io/github/stars/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra">
 
 ---
 ## CVE-2026-99233 ()
@@ -15561,6 +15562,11 @@
 - [Ghost-Bx1/Cloudflare-Exploits-CVE-2026-14440-CVE-2026-3125-CVE-2025-0651](https://github.com/Ghost-Bx1/Cloudflare-Exploits-CVE-2026-14440-CVE-2026-3125-CVE-2025-0651)	<img alt="forks" src="https://img.shields.io/github/forks/Ghost-Bx1/Cloudflare-Exploits-CVE-2026-14440-CVE-2026-3125-CVE-2025-0651">	<img alt="stars" src="https://img.shields.io/github/stars/Ghost-Bx1/Cloudflare-Exploits-CVE-2026-14440-CVE-2026-3125-CVE-2025-0651">
 
 ---
+## CVE-2026-144346 ()
+> 
+- [im0xfay/CVE-2026-144346](https://github.com/im0xfay/CVE-2026-144346)	<img alt="forks" src="https://img.shields.io/github/forks/im0xfay/CVE-2026-144346">	<img alt="stars" src="https://img.shields.io/github/stars/im0xfay/CVE-2026-144346">
+
+---
 ## CVE-2026-144337 ()
 > 
 - [rahulreddykarne/CVE-2026-144337-osticket](https://github.com/rahulreddykarne/CVE-2026-144337-osticket)	<img alt="forks" src="https://img.shields.io/github/forks/rahulreddykarne/CVE-2026-144337-osticket">	<img alt="stars" src="https://img.shields.io/github/stars/rahulreddykarne/CVE-2026-144337-osticket">
@@ -17587,6 +17593,11 @@
 ## CVE-2026-124997 ()
 > 
 - [im0xfay/CVE-2026-124997](https://github.com/im0xfay/CVE-2026-124997)	<img alt="forks" src="https://img.shields.io/github/forks/im0xfay/CVE-2026-124997">	<img alt="stars" src="https://img.shields.io/github/stars/im0xfay/CVE-2026-124997">
+
+---
+## CVE-2026-124990 ()
+> 
+- [im0xfay/CVE-2026-124990](https://github.com/im0xfay/CVE-2026-124990)	<img alt="forks" src="https://img.shields.io/github/forks/im0xfay/CVE-2026-124990">	<img alt="stars" src="https://img.shields.io/github/stars/im0xfay/CVE-2026-124990">
 
 ---
 ## CVE-2026-124851 ()
