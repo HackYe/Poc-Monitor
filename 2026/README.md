@@ -2607,6 +2607,11 @@
 - [abraxas/CVE-2026-79752](https://github.com/abraxas/CVE-2026-79752)	<img alt="forks" src="https://img.shields.io/github/forks/abraxas/CVE-2026-79752">	<img alt="stars" src="https://img.shields.io/github/stars/abraxas/CVE-2026-79752">
 
 ---
+## CVE-2026-79724 ()
+> 
+- [zenniskayy2k4/CVE-2026-79724](https://github.com/zenniskayy2k4/CVE-2026-79724)	<img alt="forks" src="https://img.shields.io/github/forks/zenniskayy2k4/CVE-2026-79724">	<img alt="stars" src="https://img.shields.io/github/stars/zenniskayy2k4/CVE-2026-79724">
+
+---
 ## CVE-2026-79707 ()
 > 
 - [xqi1337/CVE-2026-79707-Exploitation](https://github.com/xqi1337/CVE-2026-79707-Exploitation)	<img alt="forks" src="https://img.shields.io/github/forks/xqi1337/CVE-2026-79707-Exploitation">	<img alt="stars" src="https://img.shields.io/github/stars/xqi1337/CVE-2026-79707-Exploitation">
@@ -3197,6 +3202,11 @@
 > 
 - [Polosss/By-Poloss..-..CVE-2026-7515-PoC](https://github.com/Polosss/By-Poloss..-..CVE-2026-7515-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/Polosss/By-Poloss..-..CVE-2026-7515-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/Polosss/By-Poloss..-..CVE-2026-7515-PoC">
 - [izxci/CVE_2026_7515](https://github.com/izxci/CVE_2026_7515)	<img alt="forks" src="https://img.shields.io/github/forks/izxci/CVE_2026_7515">	<img alt="stars" src="https://img.shields.io/github/stars/izxci/CVE_2026_7515">
+
+---
+## CVE-2026-75127 ()
+> 
+- [IlhomjonR/CVE-2026-75127](https://github.com/IlhomjonR/CVE-2026-75127)	<img alt="forks" src="https://img.shields.io/github/forks/IlhomjonR/CVE-2026-75127">	<img alt="stars" src="https://img.shields.io/github/stars/IlhomjonR/CVE-2026-75127">
 
 ---
 ## CVE-2026-75045 ()
@@ -3959,6 +3969,11 @@
 ## CVE-2026-67602 ()
 > 
 - [Hunt-Benito/the-token-was-a-row-number-cve-2026-67602-phpipam-rest-api-authentication-bypass](https://github.com/Hunt-Benito/the-token-was-a-row-number-cve-2026-67602-phpipam-rest-api-authentication-bypass)	<img alt="forks" src="https://img.shields.io/github/forks/Hunt-Benito/the-token-was-a-row-number-cve-2026-67602-phpipam-rest-api-authentication-bypass">	<img alt="stars" src="https://img.shields.io/github/stars/Hunt-Benito/the-token-was-a-row-number-cve-2026-67602-phpipam-rest-api-authentication-bypass">
+
+---
+## CVE-2026-67601 ()
+> 
+- [IlhomjonR/CVE-2026-67601](https://github.com/IlhomjonR/CVE-2026-67601)	<img alt="forks" src="https://img.shields.io/github/forks/IlhomjonR/CVE-2026-67601">	<img alt="stars" src="https://img.shields.io/github/stars/IlhomjonR/CVE-2026-67601">
 
 ---
 ## CVE-2026-67599 ()
@@ -11507,6 +11522,11 @@
 - [bx33661/CVE-2026-30039](https://github.com/bx33661/CVE-2026-30039)	<img alt="forks" src="https://img.shields.io/github/forks/bx33661/CVE-2026-30039">	<img alt="stars" src="https://img.shields.io/github/stars/bx33661/CVE-2026-30039">
 
 ---
+## CVE-2026-30007 ()
+> 
+- [lordjerry0x01/nconvert-cve-2026-30007-rce-poc](https://github.com/lordjerry0x01/nconvert-cve-2026-30007-rce-poc)	<img alt="forks" src="https://img.shields.io/github/forks/lordjerry0x01/nconvert-cve-2026-30007-rce-poc">	<img alt="stars" src="https://img.shields.io/github/stars/lordjerry0x01/nconvert-cve-2026-30007-rce-poc">
+
+---
 ## CVE-2026-29971 ()
 > 
 - [Tharooon/CVE-2026-29971](https://github.com/Tharooon/CVE-2026-29971)	<img alt="forks" src="https://img.shields.io/github/forks/Tharooon/CVE-2026-29971">	<img alt="stars" src="https://img.shields.io/github/stars/Tharooon/CVE-2026-29971">
@@ -15035,6 +15055,11 @@
 - [katranSefa/CVE-2026-1555](https://github.com/katranSefa/CVE-2026-1555)	<img alt="forks" src="https://img.shields.io/github/forks/katranSefa/CVE-2026-1555">	<img alt="stars" src="https://img.shields.io/github/stars/katranSefa/CVE-2026-1555">
 
 ---
+## CVE-2026-155121 ()
+> 
+- [dinosn/CVE-2026-155121](https://github.com/dinosn/CVE-2026-155121)	<img alt="forks" src="https://img.shields.io/github/forks/dinosn/CVE-2026-155121">	<img alt="stars" src="https://img.shields.io/github/stars/dinosn/CVE-2026-155121">
+
+---
 ## CVE-2026-1550 ()
 > 
 - [rsecroot/CVE-2026-1550](https://github.com/rsecroot/CVE-2026-1550)	<img alt="forks" src="https://img.shields.io/github/forks/rsecroot/CVE-2026-1550">	<img alt="stars" src="https://img.shields.io/github/stars/rsecroot/CVE-2026-1550">
@@ -15362,6 +15387,11 @@
 - [Ashwesker/Ashwesker-CVE-2026-1470](https://github.com/Ashwesker/Ashwesker-CVE-2026-1470)	<img alt="forks" src="https://img.shields.io/github/forks/Ashwesker/Ashwesker-CVE-2026-1470">	<img alt="stars" src="https://img.shields.io/github/stars/Ashwesker/Ashwesker-CVE-2026-1470">
 
 ---
+## CVE-2026-146888 ()
+> 
+- [dinosn/CVE-2026-146888](https://github.com/dinosn/CVE-2026-146888)	<img alt="forks" src="https://img.shields.io/github/forks/dinosn/CVE-2026-146888">	<img alt="stars" src="https://img.shields.io/github/stars/dinosn/CVE-2026-146888">
+
+---
 ## CVE-2026-146825 ()
 > 
 - [Try2Take/CVE-2026-146825](https://github.com/Try2Take/CVE-2026-146825)	<img alt="forks" src="https://img.shields.io/github/forks/Try2Take/CVE-2026-146825">	<img alt="stars" src="https://img.shields.io/github/stars/Try2Take/CVE-2026-146825">
@@ -15667,6 +15697,7 @@
 - [wnstify/cve-2026-143466-addrform-block](https://github.com/wnstify/cve-2026-143466-addrform-block)	<img alt="forks" src="https://img.shields.io/github/forks/wnstify/cve-2026-143466-addrform-block">	<img alt="stars" src="https://img.shields.io/github/stars/wnstify/cve-2026-143466-addrform-block">
 - [ylh440104/UAR-Android-CVE-2026-143466](https://github.com/ylh440104/UAR-Android-CVE-2026-143466)	<img alt="forks" src="https://img.shields.io/github/forks/ylh440104/UAR-Android-CVE-2026-143466">	<img alt="stars" src="https://img.shields.io/github/stars/ylh440104/UAR-Android-CVE-2026-143466">
 - [FuckYourAndroid/UAR-Android-CVE-2026-143466](https://github.com/FuckYourAndroid/UAR-Android-CVE-2026-143466)	<img alt="forks" src="https://img.shields.io/github/forks/FuckYourAndroid/UAR-Android-CVE-2026-143466">	<img alt="stars" src="https://img.shields.io/github/stars/FuckYourAndroid/UAR-Android-CVE-2026-143466">
+- [FuckYourAndroid/CVE-2026-143466](https://github.com/FuckYourAndroid/CVE-2026-143466)	<img alt="forks" src="https://img.shields.io/github/forks/FuckYourAndroid/CVE-2026-143466">	<img alt="stars" src="https://img.shields.io/github/stars/FuckYourAndroid/CVE-2026-143466">
 
 ---
 ## CVE-2026-1434 ()
@@ -15696,6 +15727,7 @@
 - [caodaxian007/uar-419](https://github.com/caodaxian007/uar-419)	<img alt="forks" src="https://img.shields.io/github/forks/caodaxian007/uar-419">	<img alt="stars" src="https://img.shields.io/github/stars/caodaxian007/uar-419">
 - [evnrowa/vivo-x500-lpe](https://github.com/evnrowa/vivo-x500-lpe)	<img alt="forks" src="https://img.shields.io/github/forks/evnrowa/vivo-x500-lpe">	<img alt="stars" src="https://img.shields.io/github/stars/evnrowa/vivo-x500-lpe">
 - [AwesomeHyper/CVE-2026-143204](https://github.com/AwesomeHyper/CVE-2026-143204)	<img alt="forks" src="https://img.shields.io/github/forks/AwesomeHyper/CVE-2026-143204">	<img alt="stars" src="https://img.shields.io/github/stars/AwesomeHyper/CVE-2026-143204">
+- [FuckYourAndroid/CVE-2026-143204](https://github.com/FuckYourAndroid/CVE-2026-143204)	<img alt="forks" src="https://img.shields.io/github/forks/FuckYourAndroid/CVE-2026-143204">	<img alt="stars" src="https://img.shields.io/github/stars/FuckYourAndroid/CVE-2026-143204">
 
 ---
 ## CVE-2026-143152 ()
