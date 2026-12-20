@@ -15010,6 +15010,11 @@
 - [IamDremig/CVE-2026-15598](https://github.com/IamDremig/CVE-2026-15598)	<img alt="forks" src="https://img.shields.io/github/forks/IamDremig/CVE-2026-15598">	<img alt="stars" src="https://img.shields.io/github/stars/IamDremig/CVE-2026-15598">
 
 ---
+## CVE-2026-155970 ()
+> 
+- [miguelgonpam/CVE-2026-155970](https://github.com/miguelgonpam/CVE-2026-155970)	<img alt="forks" src="https://img.shields.io/github/forks/miguelgonpam/CVE-2026-155970">	<img alt="stars" src="https://img.shields.io/github/stars/miguelgonpam/CVE-2026-155970">
+
+---
 ## CVE-2026-155908 ()
 > 
 - [googlesky/CVE-2026-155908](https://github.com/googlesky/CVE-2026-155908)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-155908">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-155908">
@@ -15101,6 +15106,11 @@
 ## CVE-2026-152762 ()
 > 
 - [googlesky/CVE-2026-152762](https://github.com/googlesky/CVE-2026-152762)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-152762">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-152762">
+
+---
+## CVE-2026-152654 ()
+> 
+- [0x45dd/CVE-2026-152654](https://github.com/0x45dd/CVE-2026-152654)	<img alt="forks" src="https://img.shields.io/github/forks/0x45dd/CVE-2026-152654">	<img alt="stars" src="https://img.shields.io/github/stars/0x45dd/CVE-2026-152654">
 
 ---
 ## CVE-2026-152634 ()
@@ -19084,6 +19094,11 @@
 ## CVE-2026-11450 ()
 > 
 - [Hunt-Benito/glinet-beryl-ax-triple-rce-cve-2026-11450-11451-11452-unauthenticated-root-on-travel-router](https://github.com/Hunt-Benito/glinet-beryl-ax-triple-rce-cve-2026-11450-11451-11452-unauthenticated-root-on-travel-router)	<img alt="forks" src="https://img.shields.io/github/forks/Hunt-Benito/glinet-beryl-ax-triple-rce-cve-2026-11450-11451-11452-unauthenticated-root-on-travel-router">	<img alt="stars" src="https://img.shields.io/github/stars/Hunt-Benito/glinet-beryl-ax-triple-rce-cve-2026-11450-11451-11452-unauthenticated-root-on-travel-router">
+
+---
+## CVE-2026-114461 ()
+> 
+- [shinyColumn/CVE-2026-114461](https://github.com/shinyColumn/CVE-2026-114461)	<img alt="forks" src="https://img.shields.io/github/forks/shinyColumn/CVE-2026-114461">	<img alt="stars" src="https://img.shields.io/github/stars/shinyColumn/CVE-2026-114461">
 
 ---
 ## CVE-2026-114432 ()
