@@ -3935,6 +3935,7 @@ This issue affects YARPP: from n/a through 5.30.10.
 - [h0nayuzu/pdfjs-cve-2024-4367-poc](https://github.com/h0nayuzu/pdfjs-cve-2024-4367-poc)	<img alt="forks" src="https://img.shields.io/github/forks/h0nayuzu/pdfjs-cve-2024-4367-poc">	<img alt="stars" src="https://img.shields.io/github/stars/h0nayuzu/pdfjs-cve-2024-4367-poc">
 - [crushforyou/CVE-2024-4367_payload](https://github.com/crushforyou/CVE-2024-4367_payload)	<img alt="forks" src="https://img.shields.io/github/forks/crushforyou/CVE-2024-4367_payload">	<img alt="stars" src="https://img.shields.io/github/stars/crushforyou/CVE-2024-4367_payload">
 - [toobunbo/CVE-2024-4367](https://github.com/toobunbo/CVE-2024-4367)	<img alt="forks" src="https://img.shields.io/github/forks/toobunbo/CVE-2024-4367">	<img alt="stars" src="https://img.shields.io/github/stars/toobunbo/CVE-2024-4367">
+- [testalways/CVE-2024-4367-POC](https://github.com/testalways/CVE-2024-4367-POC)	<img alt="forks" src="https://img.shields.io/github/forks/testalways/CVE-2024-4367-POC">	<img alt="stars" src="https://img.shields.io/github/stars/testalways/CVE-2024-4367-POC">
 
 ---
 ## CVE-2024-43639 ()
@@ -4936,6 +4937,7 @@ Substitutions in server context that use a backreferences or variables as the f
 > 
 - [d13-l1t3/cve-2024-38474](https://github.com/d13-l1t3/cve-2024-38474)	<img alt="forks" src="https://img.shields.io/github/forks/d13-l1t3/cve-2024-38474">	<img alt="stars" src="https://img.shields.io/github/stars/d13-l1t3/cve-2024-38474">
 - [mrmtwoj/apache-vulnerability-testing](https://github.com/mrmtwoj/apache-vulnerability-testing)	<img alt="forks" src="https://img.shields.io/github/forks/mrmtwoj/apache-vulnerability-testing">	<img alt="stars" src="https://img.shields.io/github/stars/mrmtwoj/apache-vulnerability-testing">
+- [0x45dd/CVE-2024-38474](https://github.com/0x45dd/CVE-2024-38474)	<img alt="forks" src="https://img.shields.io/github/forks/0x45dd/CVE-2024-38474">	<img alt="stars" src="https://img.shields.io/github/stars/0x45dd/CVE-2024-38474">
 
 ---
 ## CVE-2024-38473 (2024-07-01T19:15:00)

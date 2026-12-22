@@ -8807,6 +8807,7 @@
 - [Seif-Abdelhamid/nextjs-middleware-bypass-lab](https://github.com/Seif-Abdelhamid/nextjs-middleware-bypass-lab)	<img alt="forks" src="https://img.shields.io/github/forks/Seif-Abdelhamid/nextjs-middleware-bypass-lab">	<img alt="stars" src="https://img.shields.io/github/stars/Seif-Abdelhamid/nextjs-middleware-bypass-lab">
 - [bruno-soares-meerkat/shield-canary](https://github.com/bruno-soares-meerkat/shield-canary)	<img alt="forks" src="https://img.shields.io/github/forks/bruno-soares-meerkat/shield-canary">	<img alt="stars" src="https://img.shields.io/github/stars/bruno-soares-meerkat/shield-canary">
 - [Hacck3y/CVE-2025-29927-POC](https://github.com/Hacck3y/CVE-2025-29927-POC)	<img alt="forks" src="https://img.shields.io/github/forks/Hacck3y/CVE-2025-29927-POC">	<img alt="stars" src="https://img.shields.io/github/stars/Hacck3y/CVE-2025-29927-POC">
+- [0x45dd/CVE-2025-29927](https://github.com/0x45dd/CVE-2025-29927)	<img alt="forks" src="https://img.shields.io/github/forks/0x45dd/CVE-2025-29927">	<img alt="stars" src="https://img.shields.io/github/stars/0x45dd/CVE-2025-29927">
 
 ---
 ## CVE-2025-29891 ()
