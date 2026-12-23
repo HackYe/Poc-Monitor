@@ -152,6 +152,7 @@
 - [CyberCTF/vulhub-php-cve-2012-1823](https://github.com/CyberCTF/vulhub-php-cve-2012-1823)	<img alt="forks" src="https://img.shields.io/github/forks/CyberCTF/vulhub-php-cve-2012-1823">	<img alt="stars" src="https://img.shields.io/github/stars/CyberCTF/vulhub-php-cve-2012-1823">
 - [yilmaz8596/metasploitable-vulnerability-assessment](https://github.com/yilmaz8596/metasploitable-vulnerability-assessment)	<img alt="forks" src="https://img.shields.io/github/forks/yilmaz8596/metasploitable-vulnerability-assessment">	<img alt="stars" src="https://img.shields.io/github/stars/yilmaz8596/metasploitable-vulnerability-assessment">
 - [mujtaba815/metasploitable2-php-cgi-exploit](https://github.com/mujtaba815/metasploitable2-php-cgi-exploit)	<img alt="forks" src="https://img.shields.io/github/forks/mujtaba815/metasploitable2-php-cgi-exploit">	<img alt="stars" src="https://img.shields.io/github/stars/mujtaba815/metasploitable2-php-cgi-exploit">
+- [Benz0o0/cve-2012-1823-php-cgi-lab](https://github.com/Benz0o0/cve-2012-1823-php-cgi-lab)	<img alt="forks" src="https://img.shields.io/github/forks/Benz0o0/cve-2012-1823-php-cgi-lab">	<img alt="stars" src="https://img.shields.io/github/stars/Benz0o0/cve-2012-1823-php-cgi-lab">
 
 ---
 ## CVE-2012-1803 ()
