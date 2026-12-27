@@ -9351,6 +9351,8 @@
 - [1nt1m4cy/HTB-Cohort](https://github.com/1nt1m4cy/HTB-Cohort)	<img alt="forks" src="https://img.shields.io/github/forks/1nt1m4cy/HTB-Cohort">	<img alt="stars" src="https://img.shields.io/github/stars/1nt1m4cy/HTB-Cohort">
 - [Arnau029/CVE-2026-39987-PoC](https://github.com/Arnau029/CVE-2026-39987-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/Arnau029/CVE-2026-39987-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/Arnau029/CVE-2026-39987-PoC">
 - [Jonathan1010/CVE-2026-39987](https://github.com/Jonathan1010/CVE-2026-39987)	<img alt="forks" src="https://img.shields.io/github/forks/Jonathan1010/CVE-2026-39987">	<img alt="stars" src="https://img.shields.io/github/stars/Jonathan1010/CVE-2026-39987">
+- [TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE](https://github.com/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE)	<img alt="forks" src="https://img.shields.io/github/forks/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE">	<img alt="stars" src="https://img.shields.io/github/stars/TheAslanDev/CVE-2026-39987-marimo-Pre-Auth-RCE">
+- [RockKingdom/Marimo-CVE-2026-39987](https://github.com/RockKingdom/Marimo-CVE-2026-39987)	<img alt="forks" src="https://img.shields.io/github/forks/RockKingdom/Marimo-CVE-2026-39987">	<img alt="stars" src="https://img.shields.io/github/stars/RockKingdom/Marimo-CVE-2026-39987">
 
 ---
 ## CVE-2026-39983 ()
@@ -15138,6 +15140,11 @@
 - [HELLBOY3110/cve-2026-16219-croogo-lab](https://github.com/HELLBOY3110/cve-2026-16219-croogo-lab)	<img alt="forks" src="https://img.shields.io/github/forks/HELLBOY3110/cve-2026-16219-croogo-lab">	<img alt="stars" src="https://img.shields.io/github/stars/HELLBOY3110/cve-2026-16219-croogo-lab">
 
 ---
+## CVE-2026-160577 ()
+> 
+- [zapstiko/CVE-2026-160577](https://github.com/zapstiko/CVE-2026-160577)	<img alt="forks" src="https://img.shields.io/github/forks/zapstiko/CVE-2026-160577">	<img alt="stars" src="https://img.shields.io/github/stars/zapstiko/CVE-2026-160577">
+
+---
 ## CVE-2026-160417 ()
 > 
 - [googlesky/CVE-2026-160417](https://github.com/googlesky/CVE-2026-160417)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-160417">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-160417">
@@ -15981,6 +15988,7 @@
 > 
 - [Sable-Research/CVE-2026-145717](https://github.com/Sable-Research/CVE-2026-145717)	<img alt="forks" src="https://img.shields.io/github/forks/Sable-Research/CVE-2026-145717">	<img alt="stars" src="https://img.shields.io/github/stars/Sable-Research/CVE-2026-145717">
 - [CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717](https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717)	<img alt="forks" src="https://img.shields.io/github/forks/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717">	<img alt="stars" src="https://img.shields.io/github/stars/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717">
+- [ashrafzaryouh/CVE-2026-145717](https://github.com/ashrafzaryouh/CVE-2026-145717)	<img alt="forks" src="https://img.shields.io/github/forks/ashrafzaryouh/CVE-2026-145717">	<img alt="stars" src="https://img.shields.io/github/stars/ashrafzaryouh/CVE-2026-145717">
 
 ---
 ## CVE-2026-145705 ()
@@ -16051,6 +16059,11 @@
 ## CVE-2026-145441 ()
 > 
 - [spencerzach70-sketch/cve-2026-145441-appleavd](https://github.com/spencerzach70-sketch/cve-2026-145441-appleavd)	<img alt="forks" src="https://img.shields.io/github/forks/spencerzach70-sketch/cve-2026-145441-appleavd">	<img alt="stars" src="https://img.shields.io/github/stars/spencerzach70-sketch/cve-2026-145441-appleavd">
+
+---
+## CVE-2026-145420 ()
+> 
+- [SpyGdev/CVE-2026-145420](https://github.com/SpyGdev/CVE-2026-145420)	<img alt="forks" src="https://img.shields.io/github/forks/SpyGdev/CVE-2026-145420">	<img alt="stars" src="https://img.shields.io/github/stars/SpyGdev/CVE-2026-145420">
 
 ---
 ## CVE-2026-145404 ()
@@ -16259,6 +16272,8 @@
 - [misavv/BingsuQuest3sRoot](https://github.com/misavv/BingsuQuest3sRoot)	<img alt="forks" src="https://img.shields.io/github/forks/misavv/BingsuQuest3sRoot">	<img alt="stars" src="https://img.shields.io/github/stars/misavv/BingsuQuest3sRoot">
 - [aeroheaven/uar-elevate](https://github.com/aeroheaven/uar-elevate)	<img alt="forks" src="https://img.shields.io/github/forks/aeroheaven/uar-elevate">	<img alt="stars" src="https://img.shields.io/github/stars/aeroheaven/uar-elevate">
 - [imeiplus/cve-2026-143204](https://github.com/imeiplus/cve-2026-143204)	<img alt="forks" src="https://img.shields.io/github/forks/imeiplus/cve-2026-143204">	<img alt="stars" src="https://img.shields.io/github/stars/imeiplus/cve-2026-143204">
+- [u3211426934-ui/iqoo16-cve-2026-143204](https://github.com/u3211426934-ui/iqoo16-cve-2026-143204)	<img alt="forks" src="https://img.shields.io/github/forks/u3211426934-ui/iqoo16-cve-2026-143204">	<img alt="stars" src="https://img.shields.io/github/stars/u3211426934-ui/iqoo16-cve-2026-143204">
+- [KeruxNeo/CVE-2026-143204-UAR-APP](https://github.com/KeruxNeo/CVE-2026-143204-UAR-APP)	<img alt="forks" src="https://img.shields.io/github/forks/KeruxNeo/CVE-2026-143204-UAR-APP">	<img alt="stars" src="https://img.shields.io/github/stars/KeruxNeo/CVE-2026-143204-UAR-APP">
 
 ---
 ## CVE-2026-143152 ()
@@ -20131,6 +20146,7 @@
 - [SSJCorpSec/cve-2026-111760-40b639e0](https://github.com/SSJCorpSec/cve-2026-111760-40b639e0)	<img alt="forks" src="https://img.shields.io/github/forks/SSJCorpSec/cve-2026-111760-40b639e0">	<img alt="stars" src="https://img.shields.io/github/stars/SSJCorpSec/cve-2026-111760-40b639e0">
 - [SSJCorpSec/cve-2026-111760-b3-85967fc9](https://github.com/SSJCorpSec/cve-2026-111760-b3-85967fc9)	<img alt="forks" src="https://img.shields.io/github/forks/SSJCorpSec/cve-2026-111760-b3-85967fc9">	<img alt="stars" src="https://img.shields.io/github/stars/SSJCorpSec/cve-2026-111760-b3-85967fc9">
 - [googlesky/CVE-2026-111760](https://github.com/googlesky/CVE-2026-111760)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-111760">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-111760">
+- [mxxnknght/cve-2026-111760-git-submodule-symlink-rce](https://github.com/mxxnknght/cve-2026-111760-git-submodule-symlink-rce)	<img alt="forks" src="https://img.shields.io/github/forks/mxxnknght/cve-2026-111760-git-submodule-symlink-rce">	<img alt="stars" src="https://img.shields.io/github/stars/mxxnknght/cve-2026-111760-git-submodule-symlink-rce">
 
 ---
 ## CVE-2026-111585 ()
