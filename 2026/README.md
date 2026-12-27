@@ -15140,9 +15140,24 @@
 - [HELLBOY3110/cve-2026-16219-croogo-lab](https://github.com/HELLBOY3110/cve-2026-16219-croogo-lab)	<img alt="forks" src="https://img.shields.io/github/forks/HELLBOY3110/cve-2026-16219-croogo-lab">	<img alt="stars" src="https://img.shields.io/github/stars/HELLBOY3110/cve-2026-16219-croogo-lab">
 
 ---
+## CVE-2026-160584 ()
+> 
+- [superslop/CVE-2026-160584](https://github.com/superslop/CVE-2026-160584)	<img alt="forks" src="https://img.shields.io/github/forks/superslop/CVE-2026-160584">	<img alt="stars" src="https://img.shields.io/github/stars/superslop/CVE-2026-160584">
+
+---
 ## CVE-2026-160577 ()
 > 
 - [zapstiko/CVE-2026-160577](https://github.com/zapstiko/CVE-2026-160577)	<img alt="forks" src="https://img.shields.io/github/forks/zapstiko/CVE-2026-160577">	<img alt="stars" src="https://img.shields.io/github/stars/zapstiko/CVE-2026-160577">
+
+---
+## CVE-2026-160569 ()
+> 
+- [superslop/CVE-2026-160569](https://github.com/superslop/CVE-2026-160569)	<img alt="forks" src="https://img.shields.io/github/forks/superslop/CVE-2026-160569">	<img alt="stars" src="https://img.shields.io/github/stars/superslop/CVE-2026-160569">
+
+---
+## CVE-2026-160567 ()
+> 
+- [googlesky/CVE-2026-160567](https://github.com/googlesky/CVE-2026-160567)	<img alt="forks" src="https://img.shields.io/github/forks/googlesky/CVE-2026-160567">	<img alt="stars" src="https://img.shields.io/github/stars/googlesky/CVE-2026-160567">
 
 ---
 ## CVE-2026-160417 ()
@@ -16043,6 +16058,11 @@
 - [ubitquity/cve-2026-145693-exchange-virtual-patch](https://github.com/ubitquity/cve-2026-145693-exchange-virtual-patch)	<img alt="forks" src="https://img.shields.io/github/forks/ubitquity/cve-2026-145693-exchange-virtual-patch">	<img alt="stars" src="https://img.shields.io/github/stars/ubitquity/cve-2026-145693-exchange-virtual-patch">
 
 ---
+## CVE-2026-145683 ()
+> 
+- [Dannners/CVE-2026-145683_POC](https://github.com/Dannners/CVE-2026-145683_POC)	<img alt="forks" src="https://img.shields.io/github/forks/Dannners/CVE-2026-145683_POC">	<img alt="stars" src="https://img.shields.io/github/stars/Dannners/CVE-2026-145683_POC">
+
+---
 ## CVE-2026-145535 ()
 > 
 - [D7EAD/CVE-2026-145535](https://github.com/D7EAD/CVE-2026-145535)	<img alt="forks" src="https://img.shields.io/github/forks/D7EAD/CVE-2026-145535">	<img alt="stars" src="https://img.shields.io/github/stars/D7EAD/CVE-2026-145535">
@@ -16274,6 +16294,8 @@
 - [imeiplus/cve-2026-143204](https://github.com/imeiplus/cve-2026-143204)	<img alt="forks" src="https://img.shields.io/github/forks/imeiplus/cve-2026-143204">	<img alt="stars" src="https://img.shields.io/github/stars/imeiplus/cve-2026-143204">
 - [u3211426934-ui/iqoo16-cve-2026-143204](https://github.com/u3211426934-ui/iqoo16-cve-2026-143204)	<img alt="forks" src="https://img.shields.io/github/forks/u3211426934-ui/iqoo16-cve-2026-143204">	<img alt="stars" src="https://img.shields.io/github/stars/u3211426934-ui/iqoo16-cve-2026-143204">
 - [KeruxNeo/CVE-2026-143204-UAR-APP](https://github.com/KeruxNeo/CVE-2026-143204-UAR-APP)	<img alt="forks" src="https://img.shields.io/github/forks/KeruxNeo/CVE-2026-143204-UAR-APP">	<img alt="stars" src="https://img.shields.io/github/stars/KeruxNeo/CVE-2026-143204-UAR-APP">
+- [lingling1145145/K90Max-Dimensity-Root](https://github.com/lingling1145145/K90Max-Dimensity-Root)	<img alt="forks" src="https://img.shields.io/github/forks/lingling1145145/K90Max-Dimensity-Root">	<img alt="stars" src="https://img.shields.io/github/stars/lingling1145145/K90Max-Dimensity-Root">
+- [carry1173567519/honor-ptp-rootone-three-channel](https://github.com/carry1173567519/honor-ptp-rootone-three-channel)	<img alt="forks" src="https://img.shields.io/github/forks/carry1173567519/honor-ptp-rootone-three-channel">	<img alt="stars" src="https://img.shields.io/github/stars/carry1173567519/honor-ptp-rootone-three-channel">
 
 ---
 ## CVE-2026-143152 ()

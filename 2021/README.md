@@ -2811,6 +2811,7 @@
 - [oubellaismail/CVE-2021-41773-Lab](https://github.com/oubellaismail/CVE-2021-41773-Lab)	<img alt="forks" src="https://img.shields.io/github/forks/oubellaismail/CVE-2021-41773-Lab">	<img alt="stars" src="https://img.shields.io/github/stars/oubellaismail/CVE-2021-41773-Lab">
 - [Bl00dr4yne/cve-2021-41773-lab](https://github.com/Bl00dr4yne/cve-2021-41773-lab)	<img alt="forks" src="https://img.shields.io/github/forks/Bl00dr4yne/cve-2021-41773-lab">	<img alt="stars" src="https://img.shields.io/github/stars/Bl00dr4yne/cve-2021-41773-lab">
 - [Sadia-tahir2309/nuclei-cve-2021-41773](https://github.com/Sadia-tahir2309/nuclei-cve-2021-41773)	<img alt="forks" src="https://img.shields.io/github/forks/Sadia-tahir2309/nuclei-cve-2021-41773">	<img alt="stars" src="https://img.shields.io/github/stars/Sadia-tahir2309/nuclei-cve-2021-41773">
+- [Fadiminuru05/apache-cve-2021-41773-lab](https://github.com/Fadiminuru05/apache-cve-2021-41773-lab)	<img alt="forks" src="https://img.shields.io/github/forks/Fadiminuru05/apache-cve-2021-41773-lab">	<img alt="stars" src="https://img.shields.io/github/stars/Fadiminuru05/apache-cve-2021-41773-lab">
 
 ---
 ## CVE-2021-41771 (2021-11-08T06:15:00)

@@ -5371,6 +5371,7 @@ To prevent these attacks, users are recommended to upgrade to version 5.1.1 or a
 - [justwezzz/CVE-2023-33107-908SH](https://github.com/justwezzz/CVE-2023-33107-908SH)	<img alt="forks" src="https://img.shields.io/github/forks/justwezzz/CVE-2023-33107-908SH">	<img alt="stars" src="https://img.shields.io/github/stars/justwezzz/CVE-2023-33107-908SH">
 - [miyoubi/Fracture](https://github.com/miyoubi/Fracture)	<img alt="forks" src="https://img.shields.io/github/forks/miyoubi/Fracture">	<img alt="stars" src="https://img.shields.io/github/stars/miyoubi/Fracture">
 - [lokey0905/nokia34-cve-2023-33107](https://github.com/lokey0905/nokia34-cve-2023-33107)	<img alt="forks" src="https://img.shields.io/github/forks/lokey0905/nokia34-cve-2023-33107">	<img alt="stars" src="https://img.shields.io/github/stars/lokey0905/nokia34-cve-2023-33107">
+- [MocaRanOfficial/cve-2023-33107-4.19-research-preview](https://github.com/MocaRanOfficial/cve-2023-33107-4.19-research-preview)	<img alt="forks" src="https://img.shields.io/github/forks/MocaRanOfficial/cve-2023-33107-4.19-research-preview">	<img alt="stars" src="https://img.shields.io/github/stars/MocaRanOfficial/cve-2023-33107-4.19-research-preview">
 
 ---
 ## CVE-2023-33105 (2024-03-04T11:15:00)
