@@ -1870,6 +1870,7 @@ use after free.
 - [Swcct553/shv34-root](https://github.com/Swcct553/shv34-root)	<img alt="forks" src="https://img.shields.io/github/forks/Swcct553/shv34-root">	<img alt="stars" src="https://img.shields.io/github/stars/Swcct553/shv34-root">
 - [neohob/odinroot](https://github.com/neohob/odinroot)	<img alt="forks" src="https://img.shields.io/github/forks/neohob/odinroot">	<img alt="stars" src="https://img.shields.io/github/stars/neohob/odinroot">
 - [wzjwzjsd/cve-2019-2215-sagit-temp-root](https://github.com/wzjwzjsd/cve-2019-2215-sagit-temp-root)	<img alt="forks" src="https://img.shields.io/github/forks/wzjwzjsd/cve-2019-2215-sagit-temp-root">	<img alt="stars" src="https://img.shields.io/github/stars/wzjwzjsd/cve-2019-2215-sagit-temp-root">
+- [KanameRana0222/xperia-xzs-cve-2019-2215-temproot](https://github.com/KanameRana0222/xperia-xzs-cve-2019-2215-temproot)	<img alt="forks" src="https://img.shields.io/github/forks/KanameRana0222/xperia-xzs-cve-2019-2215-temproot">	<img alt="stars" src="https://img.shields.io/github/stars/KanameRana0222/xperia-xzs-cve-2019-2215-temproot">
 
 ---
 ## CVE-2019-2181 ()
