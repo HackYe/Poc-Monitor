@@ -1048,6 +1048,7 @@
 ## CVE-2026-93680 ()
 > 
 - [rmhowe425/POC-CVE-2026-93680](https://github.com/rmhowe425/POC-CVE-2026-93680)	<img alt="forks" src="https://img.shields.io/github/forks/rmhowe425/POC-CVE-2026-93680">	<img alt="stars" src="https://img.shields.io/github/stars/rmhowe425/POC-CVE-2026-93680">
+- [anthonyk2923/CVE-2026-93680](https://github.com/anthonyk2923/CVE-2026-93680)	<img alt="forks" src="https://img.shields.io/github/forks/anthonyk2923/CVE-2026-93680">	<img alt="stars" src="https://img.shields.io/github/stars/anthonyk2923/CVE-2026-93680">
 
 ---
 ## CVE-2026-93674 ()
@@ -15209,6 +15210,21 @@
 - [jamir0quai/CVE-2026-16444](https://github.com/jamir0quai/CVE-2026-16444)	<img alt="forks" src="https://img.shields.io/github/forks/jamir0quai/CVE-2026-16444">	<img alt="stars" src="https://img.shields.io/github/stars/jamir0quai/CVE-2026-16444">
 
 ---
+## CVE-2026-163739 ()
+> 
+- [jennofrie/CVE-2026-163739](https://github.com/jennofrie/CVE-2026-163739)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-163739">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-163739">
+
+---
+## CVE-2026-163738 ()
+> 
+- [jennofrie/CVE-2026-163738](https://github.com/jennofrie/CVE-2026-163738)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-163738">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-163738">
+
+---
+## CVE-2026-163526 ()
+> 
+- [jennofrie/CVE-2026-163526](https://github.com/jennofrie/CVE-2026-163526)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-163526">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-163526">
+
+---
 ## CVE-2026-16348 ()
 > 
 - [Slagzz/CVE-2026-16348](https://github.com/Slagzz/CVE-2026-16348)	<img alt="forks" src="https://img.shields.io/github/forks/Slagzz/CVE-2026-16348">	<img alt="stars" src="https://img.shields.io/github/stars/Slagzz/CVE-2026-16348">
@@ -15361,6 +15377,11 @@
 ## CVE-2026-160845 ()
 > 
 - [jennofrie/CVE-2026-160845](https://github.com/jennofrie/CVE-2026-160845)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160845">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160845">
+
+---
+## CVE-2026-160840 ()
+> 
+- [jennofrie/CVE-2026-160840-PoC](https://github.com/jennofrie/CVE-2026-160840-PoC)	<img alt="forks" src="https://img.shields.io/github/forks/jennofrie/CVE-2026-160840-PoC">	<img alt="stars" src="https://img.shields.io/github/stars/jennofrie/CVE-2026-160840-PoC">
 
 ---
 ## CVE-2026-160839 ()
@@ -15703,6 +15724,7 @@
 - [re4/ConfusedTCP-CVE-2026-157840-POC](https://github.com/re4/ConfusedTCP-CVE-2026-157840-POC)	<img alt="forks" src="https://img.shields.io/github/forks/re4/ConfusedTCP-CVE-2026-157840-POC">	<img alt="stars" src="https://img.shields.io/github/stars/re4/ConfusedTCP-CVE-2026-157840-POC">
 - [scriptzteam/Paranoid-ConfusedTCP-CVE-2026-157840](https://github.com/scriptzteam/Paranoid-ConfusedTCP-CVE-2026-157840)	<img alt="forks" src="https://img.shields.io/github/forks/scriptzteam/Paranoid-ConfusedTCP-CVE-2026-157840">	<img alt="stars" src="https://img.shields.io/github/stars/scriptzteam/Paranoid-ConfusedTCP-CVE-2026-157840">
 - [mahdi-salmanzade/CVE-2026-157840](https://github.com/mahdi-salmanzade/CVE-2026-157840)	<img alt="forks" src="https://img.shields.io/github/forks/mahdi-salmanzade/CVE-2026-157840">	<img alt="stars" src="https://img.shields.io/github/stars/mahdi-salmanzade/CVE-2026-157840">
+- [suominen/CVE-2026-157840](https://github.com/suominen/CVE-2026-157840)	<img alt="forks" src="https://img.shields.io/github/forks/suominen/CVE-2026-157840">	<img alt="stars" src="https://img.shields.io/github/stars/suominen/CVE-2026-157840">
 
 ---
 ## CVE-2026-157642 ()
@@ -16744,6 +16766,7 @@
 - [xkou/Pixel4XL-CVE143204](https://github.com/xkou/Pixel4XL-CVE143204)	<img alt="forks" src="https://img.shields.io/github/forks/xkou/Pixel4XL-CVE143204">	<img alt="stars" src="https://img.shields.io/github/stars/xkou/Pixel4XL-CVE143204">
 - [wzjwzjsd/cve-2026-143204-tcp-uaf](https://github.com/wzjwzjsd/cve-2026-143204-tcp-uaf)	<img alt="forks" src="https://img.shields.io/github/forks/wzjwzjsd/cve-2026-143204-tcp-uaf">	<img alt="stars" src="https://img.shields.io/github/stars/wzjwzjsd/cve-2026-143204-tcp-uaf">
 - [sofa7320/CVE-2026-143204-for-nova6](https://github.com/sofa7320/CVE-2026-143204-for-nova6)	<img alt="forks" src="https://img.shields.io/github/forks/sofa7320/CVE-2026-143204-for-nova6">	<img alt="stars" src="https://img.shields.io/github/stars/sofa7320/CVE-2026-143204-for-nova6">
+- [zhaojianzhong23/s25u-uar-root](https://github.com/zhaojianzhong23/s25u-uar-root)	<img alt="forks" src="https://img.shields.io/github/forks/zhaojianzhong23/s25u-uar-root">	<img alt="stars" src="https://img.shields.io/github/stars/zhaojianzhong23/s25u-uar-root">
 
 ---
 ## CVE-2026-143152 ()
